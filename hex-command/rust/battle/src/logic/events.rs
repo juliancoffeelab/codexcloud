@@ -695,7 +695,9 @@ pub(super) fn validate_event_state(
         let Some(event) = mission.scripted_events.iter().find(|e| e.id == clock.event) else {
             return Err("unknown held event".into());
         };
-        let predicates = event.when.holds();
+        let mut when = event.when.clone();
+        when.index_holds();
+        let predicates = when.holds();
         let Some(hold) = predicates
             .iter()
             .find(|hold| hold.predicate == clock.predicate)
