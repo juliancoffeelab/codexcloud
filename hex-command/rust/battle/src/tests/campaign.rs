@@ -6,7 +6,8 @@ fn authored_missions_have_valid_positions_and_restore_cleanly() {
     for campaign in rules().campaigns() {
         for (index, _mission) in campaign.chapters().iter().enumerate() {
             let game = chapter(campaign.id(), index);
-            assert!(LiveBattle::try_from_state(rules(), game.state()).is_ok());
+            let res = LiveBattle::try_from_state(rules(), game.state());
+            assert!(res.is_ok(), "{} chapter {}: {:?}", campaign.id(), index, res.err());
         }
     }
 }
