@@ -45,7 +45,7 @@ pub(crate) fn initial_state(catalogue: &Catalogue, map: &MapDefinition) -> State
                 connections: source.connections.clone(),
                 dead_ends: source.dead_ends.clone(),
                 walls: source.walls.clone(),
-                floor: source.floor.clone(),
+                floor: Some(source.floor.clone()),
                 perception,
                 light,
                 effects,

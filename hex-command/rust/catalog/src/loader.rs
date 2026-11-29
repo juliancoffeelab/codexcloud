@@ -142,28 +142,28 @@ fn resolve_abilities(
         .collect()
 }
 pub(crate) fn load_from(root: impl AsRef<Path>) -> Result<Catalogue, ContentError> {
+    let bundle = read_bundle(root)?;
+    parse(&bundle)
+}
+pub(crate) fn read_bundle(root: impl AsRef<Path>) -> Result<JsonBundle, ContentError> {
     fn read(root: &Path, directory: &Path, bundle: &mut JsonBundle) -> Result<(), ContentError> {
         for entry in std::fs::read_dir(directory)
             .map_err(|e| ContentError::new(directory.display().to_string(), e.to_string()))?
         {
-            let path = entry
-                .map_err(|e| ContentError::new(directory.display().to_string(), e.to_string()))?
-                .path();
+            let entry = entry
+                .map_err(|e| ContentError::new(directory.display().to_string(), e.to_string()))?;
+            let path = entry.path();
             if path.is_dir() {
-                read(root, &path, bundle)?
-            } else if path.extension().is_some_and(|x| x == "json") {
-                let name = path
+                read(root, &path, bundle)?;
+            } else if path.extension().and_then(|s| s.to_str()) == Some("json") {
+                let relative = path
                     .strip_prefix(root)
-                    .expect("document below root")
-                    .to_str()
-                    .expect("authored path UTF-8")
+                    .expect("entry lies beneath root")
+                    .to_string_lossy()
                     .replace('\\', "/");
-                bundle.insert(
-                    name,
-                    std::fs::read_to_string(&path).map_err(|e| {
-                        ContentError::new(path.display().to_string(), e.to_string())
-                    })?,
-                );
+                let text = std::fs::read_to_string(&path)
+                    .map_err(|e| ContentError::new(&relative, e.to_string()))?;
+                bundle.insert(relative, text);
             }
         }
         Ok(())
@@ -171,7 +171,7 @@ pub(crate) fn load_from(root: impl AsRef<Path>) -> Result<Catalogue, ContentErro
     let root = root.as_ref();
     let mut bundle = JsonBundle::new();
     read(root, root, &mut bundle)?;
-    parse(&bundle)
+    Ok(bundle)
 }
 pub(crate) fn parse(bundle: &JsonBundle) -> Result<Catalogue, ContentError> {
     static NEXT: std::sync::atomic::AtomicUsize = std::sync::atomic::AtomicUsize::new(1);
@@ -321,11 +321,28 @@ pub(crate) fn parse(bundle: &JsonBundle) -> Result<Catalogue, ContentError> {
             })
         })
         .collect::<Result<Vec<_>, ContentError>>()?;
+fn validate_map_floors(path: &str, map: &MapSource) -> Result<(), ContentError> {
+    for tile in &map.tiles {
+        if !crate::world::KNOWN_FLOORS.contains(&tile.floor.as_str()) {
+            return Err(ContentError::new(
+                path,
+                format!(
+                    "unknown tile floor {:?} at ({}, {})",
+                    tile.floor, tile.col, tile.row
+                ),
+            ));
+        }
+    }
+    Ok(())
+}
     let mut maps = Vec::new();
     for p in &manifest.scenarios {
         let source: ScenarioSource = document(bundle, p)?;
+        let map_path = sibling(p, &source.map);
+        let map: MapSource = document(bundle, &map_path)?;
+        validate_map_floors(&map_path, &map)?;
         maps.push(MapDefinition {
-            source: document(bundle, &sibling(p, &source.map))?,
+            source: map,
             tags: source.tags,
             roster: document(bundle, &sibling(p, &source.roster))?,
             characters: source.characters,
@@ -339,7 +356,9 @@ pub(crate) fn parse(bundle: &JsonBundle) -> Result<Catalogue, ContentError> {
         for stage in &source.stages {
             let path = sibling(p, stage);
             let chapter: ChapterSource = document(bundle, &path)?;
-            let map: MapSource = document(bundle, &sibling(&path, &chapter.map))?;
+            let map_path = sibling(&path, &chapter.map);
+            let map: MapSource = document(bundle, &map_path)?;
+            validate_map_floors(&map_path, &map)?;
             let id = map.map_id.clone();
             let map_revision = map.map_revision;
             maps.push(MapDefinition {

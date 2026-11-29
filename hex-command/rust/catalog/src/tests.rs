@@ -665,3 +665,86 @@ fn meta_scores_use_mean_strikes_and_owned_healing_not_incoming_healing() {
         "received healing remains an independent mechanical result"
     );
 }
+
+#[test]
+fn authored_map_tiles_require_known_floor_palettes() {
+    let floors_path = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+        .join("../../pixel/art/terrain/floors.json");
+    let floors_doc: serde_json::Value = serde_json::from_str(
+        &std::fs::read_to_string(&floors_path).expect("floors.json exists"),
+    )
+    .expect("floors.json parses");
+    let palette_keys: std::collections::BTreeSet<&str> = floors_doc["palettes"]
+        .as_object()
+        .expect("floors.json has palettes object")
+        .keys()
+        .map(String::as_str)
+        .collect();
+    let known_floors: std::collections::BTreeSet<&str> =
+        crate::world::KNOWN_FLOORS.iter().copied().collect();
+    assert_eq!(
+        known_floors, palette_keys,
+        "KNOWN_FLOORS matches pixel/art/terrain/floors.json"
+    );
+
+    let map_path = "game/campaigns/cut-groves/stages/groves-inquiry/map.json";
+    let base_bundle =
+        crate::loader::read_bundle(std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../data"))
+            .expect("authored data bundle loads");
+    let base_map: serde_json::Value = serde_json::from_str(
+        base_bundle.get(map_path).expect("cut-groves map in bundle"),
+    )
+    .expect("map parses as JSON");
+
+    for (label, expected, mutate) in [
+        (
+            "missing floor",
+            "missing field `floor`",
+            Box::new(|tile: &mut serde_json::Map<String, serde_json::Value>| {
+                tile.remove("floor");
+            }) as Box<dyn Fn(&mut serde_json::Map<String, serde_json::Value>)>,
+        ),
+        (
+            "null floor",
+            "invalid type: null",
+            Box::new(|tile: &mut serde_json::Map<String, serde_json::Value>| {
+                tile.insert("floor".into(), serde_json::Value::Null);
+            }),
+        ),
+        (
+            "empty floor",
+            "unknown tile floor",
+            Box::new(|tile: &mut serde_json::Map<String, serde_json::Value>| {
+                tile.insert("floor".into(), serde_json::Value::String(String::new()));
+            }),
+        ),
+        (
+            "unknown floor",
+            "unknown tile floor",
+            Box::new(|tile: &mut serde_json::Map<String, serde_json::Value>| {
+                tile.insert(
+                    "floor".into(),
+                    serde_json::Value::String("not-a-real-floor".into()),
+                );
+            }),
+        ),
+    ] {
+        let mut bad_map = base_map.clone();
+        let tile = bad_map["tiles"][0]
+            .as_object_mut()
+            .expect("first tile is an object");
+        mutate(tile);
+        let mut bundle = base_bundle.clone();
+        bundle.insert(
+            map_path.to_owned(),
+            serde_json::to_string(&bad_map).expect("bad map serializes"),
+        );
+        let err = Catalogue::from_json_bundle(&bundle)
+            .err()
+            .unwrap_or_else(|| panic!("expected hard failure for {label}"));
+        assert!(
+            err.to_string().contains(expected),
+            "error for {label} should contain {expected:?}, got: {err}"
+        );
+    }
+}

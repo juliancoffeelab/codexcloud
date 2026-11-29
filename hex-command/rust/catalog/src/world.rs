@@ -20,6 +20,19 @@ impl EnvironmentDefinition {
         &self.source.effects
     }
 }
+pub const KNOWN_FLOORS: &[&str] = &[
+    "green-plain",
+    "green-forest",
+    "dark-water",
+    "shallow-water",
+    "marsh",
+    "autumn-forest",
+    "snow-forest",
+    "mountain-rock",
+    "castle-paving",
+    "cave-stone",
+];
+
 #[derive(Clone, Debug, Deserialize, Serialize)]
 #[serde(rename_all = "camelCase", deny_unknown_fields)]
 pub struct MapTile {
@@ -31,7 +44,7 @@ pub struct MapTile {
     pub connections: Option<Vec<HexDirection>>,
     pub dead_ends: Option<Vec<HexDirection>>,
     pub walls: Option<Vec<HexDirection>>,
-    pub floor: Option<Text>,
+    pub floor: Text,
     pub environment_effects: Vec<Text>,
 }
 #[derive(Deserialize)]

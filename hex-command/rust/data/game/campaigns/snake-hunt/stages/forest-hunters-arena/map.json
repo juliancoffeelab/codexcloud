@@ -18,7 +18,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 1,
@@ -29,7 +30,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 2,
@@ -40,7 +42,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 3,
@@ -51,7 +54,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 4,
@@ -62,7 +66,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 5,
@@ -73,7 +78,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 6,
@@ -84,7 +90,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 7,
@@ -95,7 +102,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 8,
@@ -106,7 +114,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 9,
@@ -117,7 +126,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 10,
@@ -128,7 +138,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 11,
@@ -139,7 +150,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 12,
@@ -150,7 +162,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 0,
@@ -161,7 +174,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 1,
@@ -172,7 +186,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 2,
@@ -183,7 +198,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 3,
@@ -194,7 +210,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 4,
@@ -205,7 +222,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 5,
@@ -216,7 +234,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 6,
@@ -227,7 +246,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 7,
@@ -238,7 +258,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 8,
@@ -249,7 +270,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 9,
@@ -260,7 +282,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 10,
@@ -271,7 +294,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 11,
@@ -282,7 +306,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 12,
@@ -293,7 +318,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 0,
@@ -304,7 +330,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 1,
@@ -315,7 +342,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 2,
@@ -326,7 +354,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 3,
@@ -337,7 +366,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 4,
@@ -350,7 +380,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 5,
@@ -361,7 +392,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 6,
@@ -372,7 +404,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 7,
@@ -383,7 +416,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 8,
@@ -394,7 +428,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 9,
@@ -405,7 +440,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 10,
@@ -416,7 +452,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 11,
@@ -427,7 +464,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 12,
@@ -438,7 +476,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 0,
@@ -449,7 +488,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 1,
@@ -460,7 +500,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 2,
@@ -471,7 +512,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 3,
@@ -482,7 +524,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 4,
@@ -493,7 +536,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 5,
@@ -504,7 +548,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 6,
@@ -515,7 +560,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 7,
@@ -526,7 +572,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 8,
@@ -537,7 +584,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 9,
@@ -548,7 +596,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 10,
@@ -559,7 +608,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 11,
@@ -570,7 +620,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 12,
@@ -581,7 +632,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 0,
@@ -592,7 +644,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 1,
@@ -604,7 +657,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 2,
@@ -615,7 +669,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 3,
@@ -626,7 +681,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 4,
@@ -637,7 +693,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 5,
@@ -648,7 +705,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 6,
@@ -661,7 +719,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 7,
@@ -672,7 +731,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 8,
@@ -683,7 +743,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 9,
@@ -694,7 +755,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 10,
@@ -705,7 +767,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 11,
@@ -717,7 +780,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 12,
@@ -728,7 +792,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 0,
@@ -739,7 +804,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 1,
@@ -750,7 +816,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 2,
@@ -761,7 +828,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 3,
@@ -772,7 +840,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 4,
@@ -783,7 +852,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 5,
@@ -794,7 +864,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 6,
@@ -805,7 +876,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 7,
@@ -816,7 +888,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 8,
@@ -827,7 +900,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 9,
@@ -838,7 +912,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 10,
@@ -849,7 +924,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 11,
@@ -860,7 +936,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 12,
@@ -871,7 +948,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 0,
@@ -882,7 +960,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 1,
@@ -893,7 +972,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 2,
@@ -904,7 +984,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 3,
@@ -915,7 +996,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 4,
@@ -926,7 +1008,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 5,
@@ -937,7 +1020,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 6,
@@ -948,7 +1032,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 7,
@@ -959,7 +1044,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 8,
@@ -972,7 +1058,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 9,
@@ -983,7 +1070,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 10,
@@ -994,7 +1082,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 11,
@@ -1005,7 +1094,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 12,
@@ -1016,7 +1106,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 0,
@@ -1027,7 +1118,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 1,
@@ -1038,7 +1130,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 2,
@@ -1049,7 +1142,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 3,
@@ -1060,7 +1154,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 4,
@@ -1071,7 +1166,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 5,
@@ -1082,7 +1178,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 6,
@@ -1093,7 +1190,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 7,
@@ -1104,7 +1202,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 8,
@@ -1115,7 +1214,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 9,
@@ -1126,7 +1226,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 10,
@@ -1137,7 +1238,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 11,
@@ -1148,7 +1250,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-forest"
     },
     {
       "col": 12,
@@ -1159,7 +1262,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 0,
@@ -1170,7 +1274,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 1,
@@ -1181,7 +1286,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 2,
@@ -1192,7 +1298,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 3,
@@ -1203,7 +1310,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 4,
@@ -1214,7 +1322,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 5,
@@ -1225,7 +1334,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 6,
@@ -1236,7 +1346,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 7,
@@ -1247,7 +1358,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 8,
@@ -1258,7 +1370,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 9,
@@ -1269,7 +1382,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 10,
@@ -1280,7 +1394,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 11,
@@ -1291,7 +1406,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     },
     {
       "col": 12,
@@ -1302,7 +1418,8 @@
         "lit-ambient",
         "remember-terrain",
         "fog-reveal-3"
-      ]
+      ],
+      "floor": "green-plain"
     }
   ],
   "modifiers": {
