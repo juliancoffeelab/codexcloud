@@ -84,8 +84,8 @@
   "sight": {
     "unlimited": false,
     "sightModifiers": {
-      "lit": 0,
-      "unlit": 0,
+      "lit": 2,
+      "unlit": 1,
       "darkness": 0
     },
     "penetrates": []

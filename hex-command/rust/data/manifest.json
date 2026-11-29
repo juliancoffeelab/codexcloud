@@ -267,7 +267,8 @@
     "game/campaigns/three-gates-both-fog/campaign.json",
     "game/campaigns/rl-bone-march/campaign.json",
     "game/campaigns/rl-threeway-clash/campaign.json",
-    "game/campaigns/rl-allied-crossing/campaign.json"
+    "game/campaigns/rl-allied-crossing/campaign.json",
+    "game/campaigns/cut-groves/campaign.json"
   ],
   "simulation": {
     "rosters": "simulation/rosters.json",

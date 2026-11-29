@@ -1,0 +1,50 @@
+{
+  "id": "cut-groves",
+  "name": "Cut Groves",
+  "tagline": "Axe marks on sacred bark. Three forts hiding a butcher's bill.",
+  "description": "Lead Renn’s woodland warriors when Captain Dain’s spearmen push into the sacred groves investigating slain timber crews. Slip through the trees or break his line to inspect the three fortified logging camps and uncover who really killed the workers.",
+  "shortDescription": "Inspect three fortified timber camps in the groves and expose who killed the workers.",
+  "race": "beast",
+  "leader": "fox-spearguard-l2",
+  "ending": [
+    {
+      "portrait": "fox-spearguard-l2",
+      "text": "The groves keep their own count. Now we know who sent the axes—and who paid for the graves.",
+      "character": "renn",
+      "speaker": null,
+      "sound": null
+    }
+  ],
+  "stages": [
+    "stages/groves-inquiry/stage.json"
+  ],
+  "characters": [
+    {
+      "id": "renn",
+      "name": "Renn"
+    },
+    {
+      "id": "tala",
+      "name": "Tala"
+    },
+    {
+      "id": "dain",
+      "name": "Captain Dain"
+    }
+  ],
+  "carryover": {
+    "goldLimit": 10,
+    "veteranLimit": 4,
+    "deploymentRadius": 3,
+    "weights": {
+      "hp": 1,
+      "damage": 2,
+      "healing": 5,
+      "level": 3,
+      "experience": 0.3333333333333333
+    }
+  },
+  "tags": [
+    "human"
+  ]
+}

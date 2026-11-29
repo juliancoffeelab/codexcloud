@@ -1,0 +1,322 @@
+{
+  "requiredCompanions": [],
+  "events": [
+    {
+      "id": "leader-survival",
+      "observer": null,
+      "priority": 2147483647,
+      "remembers": false,
+      "objective": null,
+      "when": {
+        "not": {
+          "survives": {
+            "company": "player",
+            "allies": false,
+            "character": null,
+            "role": "leader",
+            "includeEvacuated": true
+          }
+        }
+      },
+      "actions": [
+        {
+          "defeat": "Renn has fallen in the groves."
+        }
+      ]
+    },
+    {
+      "id": "inspect-camp-north",
+      "observer": null,
+      "priority": 10,
+      "remembers": true,
+      "when": {
+        "own": {
+          "tile": {
+            "location": "camp-north"
+          },
+          "faction": "player",
+          "turns": 1,
+          "when": null
+        }
+      },
+      "objective": {
+        "faction": "player",
+        "id": "camp-north",
+        "label": "Inspect the northern timber camp",
+        "intent": {
+          "own": {
+            "tile": {
+              "location": "camp-north"
+            },
+            "faction": "player",
+            "turns": 1,
+            "when": null
+          }
+        },
+        "optional": false,
+        "visibleWhen": {
+          "always": true
+        },
+        "availableWhen": null,
+        "satisfiedWhen": null,
+        "preserveLives": null,
+        "playerMarker": null
+      },
+      "actions": [
+        {
+          "setFlag": "clue-north"
+        },
+        {
+          "say": [
+            {
+              "portrait": "thorncaller",
+              "text": "Half-spoiled meal sacks and clipped copper in the pay-box. The foreman was starving his own crews and pocketing the coin.",
+              "character": "tala",
+              "speaker": null,
+              "sound": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inspect-camp-center",
+      "observer": null,
+      "priority": 10,
+      "remembers": true,
+      "when": {
+        "own": {
+          "tile": {
+            "location": "camp-center"
+          },
+          "faction": "player",
+          "turns": 1,
+          "when": null
+        }
+      },
+      "objective": {
+        "faction": "player",
+        "id": "camp-center",
+        "label": "Inspect the central timber camp",
+        "intent": {
+          "own": {
+            "tile": {
+              "location": "camp-center"
+            },
+            "faction": "player",
+            "turns": 1,
+            "when": null
+          }
+        },
+        "optional": false,
+        "visibleWhen": {
+          "always": true
+        },
+        "availableWhen": null,
+        "satisfiedWhen": null,
+        "preserveLives": null,
+        "playerMarker": null
+      },
+      "actions": [
+        {
+          "setFlag": "clue-center"
+        },
+        {
+          "say": [
+            {
+              "portrait": "worker",
+              "text": "Don\u2019t shoot! Half the crew threw down their axes three days back and demanded full pay. The foreman barred the gates and sent for hired knives.",
+              "character": null,
+              "speaker": "Timber Worker",
+              "sound": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inspect-camp-south",
+      "observer": null,
+      "priority": 10,
+      "remembers": true,
+      "when": {
+        "own": {
+          "tile": {
+            "location": "camp-south"
+          },
+          "faction": "player",
+          "turns": 1,
+          "when": null
+        }
+      },
+      "objective": {
+        "faction": "player",
+        "id": "camp-south",
+        "label": "Inspect the southern timber camp",
+        "intent": {
+          "own": {
+            "tile": {
+              "location": "camp-south"
+            },
+            "faction": "player",
+            "turns": 1,
+            "when": null
+          }
+        },
+        "optional": false,
+        "visibleWhen": {
+          "always": true
+        },
+        "availableWhen": null,
+        "satisfiedWhen": null,
+        "preserveLives": null,
+        "playerMarker": null
+      },
+      "actions": [
+        {
+          "setFlag": "clue-south"
+        },
+        {
+          "say": [
+            {
+              "portrait": "worker",
+              "text": "I heard the foreman\u2019s men by the lime-pit\u2014cheaper to bury the loud ones in the groves and blame the beasts than pay a season\u2019s wages.",
+              "character": null,
+              "speaker": "Hiding Hauler",
+              "sound": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dain-falls",
+      "observer": null,
+      "priority": 5,
+      "remembers": true,
+      "objective": null,
+      "when": {
+        "all": [
+          {
+            "not": {
+              "survives": {
+                "company": "enemy",
+                "allies": false,
+                "character": "dain",
+                "role": null,
+                "includeEvacuated": true
+              }
+            }
+          },
+          {
+            "not": {
+              "flag": "dain-spared"
+            }
+          }
+        ]
+      },
+      "actions": [
+        {
+          "setFlag": "dain-killed"
+        },
+        {
+          "say": [
+            {
+              "portrait": "fox-spearguard-l2",
+              "text": "Dain is down. Now tear open all three camps and see what they were really cutting here.",
+              "character": "renn",
+              "speaker": null,
+              "sound": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "victory-dain-spared",
+      "observer": null,
+      "priority": 1,
+      "remembers": true,
+      "objective": null,
+      "when": {
+        "all": [
+          {
+            "flag": "clue-north"
+          },
+          {
+            "flag": "clue-center"
+          },
+          {
+            "flag": "clue-south"
+          },
+          {
+            "survives": {
+              "company": "enemy",
+              "allies": false,
+              "character": "dain",
+              "role": null,
+              "includeEvacuated": true
+            }
+          }
+        ]
+      },
+      "actions": [
+        {
+          "setFlag": "dain-spared"
+        },
+        {
+          "say": [
+            {
+              "portrait": "fox-spearguard-l2",
+              "text": "Three camps, Captain. Starved crews, smashed axes, and a fresh lime-pit\u2014all behind your own palisades. Your foreman killed them.",
+              "character": "renn",
+              "speaker": null,
+              "sound": null
+            },
+            {
+              "portrait": "commander",
+              "text": "...fuck. Lower the spears. If my employers sent me to cover their own butcher\u2019s bill, we\u2019re not finished with them.",
+              "character": "dain",
+              "speaker": null,
+              "sound": null
+            }
+          ]
+        },
+        {
+          "victory": "All three camps exposed the foreman\u2019s slaughter; Captain Dain stood down."
+        }
+      ]
+    },
+    {
+      "id": "victory-dain-killed",
+      "observer": null,
+      "priority": 1,
+      "remembers": true,
+      "objective": null,
+      "when": {
+        "all": [
+          {
+            "flag": "clue-north"
+          },
+          {
+            "flag": "clue-center"
+          },
+          {
+            "flag": "clue-south"
+          },
+          {
+            "flag": "dain-killed"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "victory": "Dain fell in the groves, and all three camps exposed the foreman\u2019s slaughter."
+        }
+      ]
+    }
+  ],
+  "enemyGroups": [],
+  "enemyLeaderPost": null,
+  "defendObjectives": true
+}
