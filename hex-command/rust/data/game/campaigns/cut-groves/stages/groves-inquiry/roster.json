@@ -61,7 +61,7 @@
           "character": "renn",
           "tile": {
             "col": 2,
-            "row": 13
+            "row": 10
           },
           "id": "u1",
           "hp": "full",
@@ -80,7 +80,7 @@
           "character": "tala",
           "tile": {
             "col": 3,
-            "row": 12
+            "row": 9
           },
           "id": "u2",
           "hp": "full",
@@ -99,7 +99,7 @@
           "character": null,
           "tile": {
             "col": 3,
-            "row": 14
+            "row": 11
           },
           "id": "u3",
           "hp": "full",
@@ -118,7 +118,7 @@
           "character": null,
           "tile": {
             "col": 4,
-            "row": 13
+            "row": 10
           },
           "id": "u4",
           "hp": "full",
@@ -137,7 +137,7 @@
           "character": null,
           "tile": {
             "col": 4,
-            "row": 11
+            "row": 8
           },
           "id": "u5",
           "hp": "full",
@@ -189,7 +189,7 @@
           "character": "dain",
           "tile": {
             "col": 21,
-            "row": 9
+            "row": 10
           },
           "id": "u6",
           "hp": "full",
@@ -208,7 +208,7 @@
           "character": null,
           "tile": {
             "col": 19,
-            "row": 8
+            "row": 9
           },
           "id": "u7",
           "hp": "full",
@@ -227,7 +227,7 @@
           "character": null,
           "tile": {
             "col": 19,
-            "row": 10
+            "row": 11
           },
           "id": "u8",
           "hp": "full",
@@ -246,7 +246,7 @@
           "character": null,
           "tile": {
             "col": 20,
-            "row": 9
+            "row": 10
           },
           "id": "u9",
           "hp": "full",
@@ -284,7 +284,7 @@
           "character": null,
           "tile": {
             "col": 18,
-            "row": 12
+            "row": 14
           },
           "id": "u11",
           "hp": "full",
@@ -302,7 +302,7 @@
           "role": null,
           "character": null,
           "tile": {
-            "col": 10,
+            "col": 11,
             "row": 3
           },
           "id": "u12",
@@ -340,7 +340,7 @@
           "role": null,
           "character": null,
           "tile": {
-            "col": 13,
+            "col": 12,
             "row": 16
           },
           "id": "u14",
