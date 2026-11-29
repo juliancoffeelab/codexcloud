@@ -304,9 +304,9 @@ impl<'a, 'catalog> BattleView<'a, 'catalog> {
         }
         UnitAppearance {
             unit: format!("u{}", unit.id),
-            concealment: if !eligible {
+            concealment: if !eligible || !active {
                 UnitConcealmentAppearance::Normal
-            } else if !active || detection.iter().any(|d| d.facts.detected()) {
+            } else if detection.iter().any(|d| d.facts.detected()) {
                 UnitConcealmentAppearance::Exposed
             } else {
                 UnitConcealmentAppearance::Concealed

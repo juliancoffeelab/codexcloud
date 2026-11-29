@@ -494,3 +494,62 @@ fn sight_contributions_stack_from_weather_equipment_and_scoped_sources() {
     assert_eq!(projected.range, Some(3));
     assert!(!projected.penetrates.contains(&ConcealmentKind::Darkness));
 }
+
+#[test]
+fn concealment_appearance_is_exposed_only_when_active_cover_is_detected() {
+    let mut state = corridor(0, false);
+    for tile in &mut state.tiles {
+        tile.perception.concealment.clear();
+    }
+    state
+        .factions
+        .iter_mut()
+        .find(|f| f.id == "alpha")
+        .unwrap()
+        .relations
+        .insert("beta".into(), Relation::Hostile);
+    state
+        .factions
+        .iter_mut()
+        .find(|f| f.id == "beta")
+        .unwrap()
+        .relations
+        .insert("alpha".into(), Relation::Hostile);
+    state.units[0].r#type = "thorncaller".into();
+    state.units[0].tile = Hex::new(1, 0);
+    state.units[1].tile = Hex::new(5, 0);
+    state.tiles[1].terrain = "plains".into();
+    state.tiles[2].terrain = "forest".into();
+
+    // Outside forest: Normal (not Exposed)
+    let mut plains_session = BattleSession::from_state(rules(), state.clone());
+    plains_session.set_active_faction(Some("alpha".into()));
+    let u1 = plains_session.view().unit(1).unwrap();
+    assert_eq!(
+        plains_session.view().unit_appearance(u1).concealment,
+        UnitConcealmentAppearance::Normal
+    );
+
+    // Inside forest, far from enemy: Concealed
+    let mut hidden_state = state.clone();
+    hidden_state.units[0].tile = Hex::new(2, 0);
+    let mut hidden_session = BattleSession::from_state(rules(), hidden_state);
+    hidden_session.set_active_faction(Some("alpha".into()));
+    let u1 = hidden_session.view().unit(1).unwrap();
+    assert_eq!(
+        hidden_session.view().unit_appearance(u1).concealment,
+        UnitConcealmentAppearance::Concealed
+    );
+
+    // Inside forest, enemy adjacent (within revealWithin=1): Exposed
+    let mut spotted_state = state;
+    spotted_state.units[0].tile = Hex::new(2, 0);
+    spotted_state.units[1].tile = Hex::new(3, 0);
+    let mut spotted_session = BattleSession::from_state(rules(), spotted_state);
+    spotted_session.set_active_faction(Some("alpha".into()));
+    let u1 = spotted_session.view().unit(1).unwrap();
+    assert_eq!(
+        spotted_session.view().unit_appearance(u1).concealment,
+        UnitConcealmentAppearance::Exposed
+    );
+}

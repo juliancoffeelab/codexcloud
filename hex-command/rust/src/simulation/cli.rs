@@ -227,7 +227,15 @@ impl SimulationArgs {
             .collect();
         let landscapes = self.landscapes.unwrap_or(options.landscapes);
         options.landscapes = selection(Some(landscapes), "--landscapes", &registered)?;
-        options.campaigns = selection(self.campaigns, "--campaigns", &options.campaigns)?;
+        let registered_campaigns: Vec<_> = rules
+            .meta()
+            .simulation
+            .campaign
+            .campaigns
+            .keys()
+            .cloned()
+            .collect();
+        options.campaigns = selection(self.campaigns, "--campaigns", &registered_campaigns)?;
         options.policies = selection(
             self.policies.or_else(|| Some(vec![Policy::Balanced])),
             "--policies",
