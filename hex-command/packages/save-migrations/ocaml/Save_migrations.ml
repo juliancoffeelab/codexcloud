@@ -227,17 +227,21 @@ let convert input =
     if version = 52. then Historical_codec.V52.of_json (Migration_envelope_v52.current_save input)
     else Migration_catalogue.v51 (previous ())
   in
-  let converted =
-    if version = 53. then Historical_codec.V53.of_json (Migration_envelope.current_save input)
+  let previous () =
+    if version = 53. then Historical_codec.V53.of_json (Migration_envelope_v53.current_save input)
     else Migration_sight.v52 (previous ())
   in
-  (converted, version <> 53.)
+  let converted =
+    if version = 54. then Historical_codec.V54.of_json (Migration_envelope.current_save input)
+    else Migration_groves.v53 (previous ())
+  in
+  (converted, version <> 54.)
 
 (* Relational rules (identity, flash/turn and replay invariants) complement the
    static wire model and apply to every consumer, including storage import. *)
 let validated input =
   let value, changed = convert input in
-  let json = Migration_envelope.current_save (Historical_codec.V53.to_json value) in
+  let json = Migration_envelope.current_save (Historical_codec.V54.to_json value) in
   (Current_save.narrow value, json, changed)
 
 let migrate_typed input =

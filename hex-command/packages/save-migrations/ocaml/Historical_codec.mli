@@ -4377,6 +4377,14 @@ val encode_save53_member0_checkpoint_state_tiles_item_effects_item_effect__membe
 
 val read_save53_member1 : Js.Json.t -> save53_member1
 val encode_save53_member1 : save53_member1 -> Js.Json.t
+val read_save54 : Js.Json.t -> save54
+val encode_save54 : save54 -> Js.Json.t
+val read_save54_member0 : Js.Json.t -> save54_member0
+val encode_save54_member0 : save54_member0 -> Js.Json.t
+val read_literal_54 : Js.Json.t -> literal_54
+val encode_literal_54 : literal_54 -> Js.Json.t
+val read_save54_member1 : Js.Json.t -> save54_member1
+val encode_save54_member1 : save54_member1 -> Js.Json.t
 
 module V2 : sig
   val of_json : Js.Json.t -> Historical_types.V2.t
@@ -4718,6 +4726,19 @@ module V53 : sig
   val current_state_of_json : Js.Json.t -> Historical_types.V53.current_state
   val current_changes_item_to_json : Historical_types.V53.current_changes_item -> Js.Json.t
   val current_changes_item_of_json : Js.Json.t -> Historical_types.V53.current_changes_item
+end
+
+module V54 : sig
+  val of_json : Js.Json.t -> Historical_types.V54.t
+  val to_json : Historical_types.V54.t -> Js.Json.t
+  val current_entry_to_json : Historical_types.V54.current_entry -> Js.Json.t
+  val current_entry_of_json : Js.Json.t -> Historical_types.V54.current_entry
+  val turn_entry_to_json : Historical_types.V54.turn_entry -> Js.Json.t
+  val turn_entry_of_json : Js.Json.t -> Historical_types.V54.turn_entry
+  val current_state_to_json : Historical_types.V54.current_state -> Js.Json.t
+  val current_state_of_json : Js.Json.t -> Historical_types.V54.current_state
+  val current_changes_item_to_json : Historical_types.V54.current_changes_item -> Js.Json.t
+  val current_changes_item_of_json : Js.Json.t -> Historical_types.V54.current_changes_item
 end
 
 module Fragment : sig

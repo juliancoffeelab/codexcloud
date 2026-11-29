@@ -13,7 +13,7 @@
     "ocaml/native-v51.json": "9d7a7018bbd6a4bf36faed0fe1cd6035c863d1a4c3798c182b9a1f9716f8d173",
     "ocaml/native-v52.json": "6cf69f442eb228d2647ba27db0d8b67a70a061dc717659284a8b8ff816694323",
     "ocaml/native-v53.json": "75aca7efc4316b37f43eceaf1e03ce8a5435c9e208c75bc9b43674218f7b01c0",
-    "src/formats/readers.json": "8a8f14ec42e819fa7cd64b0d805a20c001b995546dd5d6e269ab3eaa0254fa94"
+    "src/formats/readers.json": "25532c67629bc7da7fe9c6354652339e5eb313083803e31b69a1e9e104ef92a8"
   },
   "outputs": {
     "ocaml/Native_v41.ml": "206873c2127bc812426046640d82b4136211e40cb5933331008ede98a3e278c5",
@@ -36,8 +36,8 @@
     "ocaml/Native_v52.mli": "32c8c81b9ddeede85504ef99d96b6e5a5f4604696ec9fab1df74db311e416c96",
     "ocaml/Native_v53.ml": "60da140092f35c5d2d6cad2cfb0699faf6042dde12bc65e184958933adbf4e58",
     "ocaml/Native_v53.mli": "e9f8d319aff967a9889bf690d24843f32e23bd9865c7f008392f1f300c04bc11",
-    "ocaml/Historical_types.ml": "b84f45f26382074323271956712dfe0b8e549d0e97ce24013366da6798a3da24",
-    "ocaml/Historical_codec.ml": "338dcb5a8d70e9337dac96137cfbba057557fe7b766ef5ca9f1433efda4e927f",
-    "ocaml/Historical_codec.mli": "8817820b3c94cc0b9eaec6c0502d7a43e44347804ffdc7efc89ecfd8c576e622"
+    "ocaml/Historical_types.ml": "0461a363b938bf1b2ee0065e6029b4aff051e1b9875569bfdcb8fb4667b9a29d",
+    "ocaml/Historical_codec.ml": "1871b19854af054ec5c81229cdbf531e4c0e70a016726c6372bf94fff412e5be",
+    "ocaml/Historical_codec.mli": "95ec950ca9c0452a6e42398f266a80743e9095425d712ab453d67414dc59d14f"
   }
 }

@@ -13588,6 +13588,41 @@ and decode_save53_member1 value : save53_member1 =
     setup = decode_save42_member0_setup (field value "setup");
   }
 
+and decode_save54 value : save54 =
+  if Migration_reader.matches value 4602 then `Current (decode_save54_member0 value)
+  else if Migration_reader.matches value 4604 then `Turn (decode_save54_member1 value)
+  else invalid "Invalid frozen union"
+
+and decode_save54_member0 value : save54_member0 =
+  {
+    wire =
+      wire_of_json [ "pendingEnemy"; "undo"; "progress"; "version"; "checkpoint"; "setup" ] value;
+    pending_enemy = decode_json_boolean (field value "pendingEnemy");
+    undo = decode_save34_undo_member1 (field value "undo");
+    progress = decode_save49_member0_progress (field value "progress");
+    version = decode_literal_54 (field value "version");
+    checkpoint = decode_save53_member0_checkpoint (field value "checkpoint");
+    setup = decode_save42_member0_setup (field value "setup");
+  }
+
+and decode_literal_54 value : literal_54 = `V54
+
+and decode_save54_member1 value : save54_member1 =
+  {
+    wire =
+      wire_of_json [ "pendingEnemy"; "undo"; "progress"; "version"; "checkpoint"; "setup" ] value;
+    pending_enemy = decode_literal_false (field value "pendingEnemy");
+    undo =
+      (match get value "undo" with
+      | None -> None
+      | Some x when is_undefined x -> None
+      | Some x -> Some (decode_json_undefined x));
+    progress = decode_save49_member1_progress (field value "progress");
+    version = decode_literal_54 (field value "version");
+    checkpoint = decode_save53_member0_checkpoint (field value "checkpoint");
+    setup = decode_save42_member0_setup (field value "setup");
+  }
+
 let rec encode_save2 (value : save2) : Js.Json.t =
   wire_to_json
     ~known:[ "version"; "checkpoint"; "pendingEnemy"; "planner"; "setup"; "progress"; "undo" ]
@@ -27047,6 +27082,40 @@ and encode_save53_member1 (value : save53_member1) : Js.Json.t =
     | None -> if List.mem "undo" value.wire.undefined_fields then [ ("undo", undefined) ] else []
     | Some x -> [ ("undo", encode_json_undefined x) ])
 
+and encode_save54 (value : save54) : Js.Json.t =
+  match value with `Current x -> encode_save54_member0 x | `Turn x -> encode_save54_member1 x
+
+and encode_save54_member0 (value : save54_member0) : Js.Json.t =
+  wire_to_json
+    ~known:[ "pendingEnemy"; "undo"; "progress"; "version"; "checkpoint"; "setup" ]
+    value.wire
+    [
+      ("pendingEnemy", encode_json_boolean value.pending_enemy);
+      ("undo", encode_save34_undo_member1 value.undo);
+      ("progress", encode_save49_member0_progress value.progress);
+      ("version", encode_literal_54 value.version);
+      ("checkpoint", encode_save53_member0_checkpoint value.checkpoint);
+      ("setup", encode_save42_member0_setup value.setup);
+    ]
+
+and encode_literal_54 (value : literal_54) : Js.Json.t = Js.Json.parseExn "54"
+
+and encode_save54_member1 (value : save54_member1) : Js.Json.t =
+  wire_to_json
+    ~known:[ "pendingEnemy"; "undo"; "progress"; "version"; "checkpoint"; "setup" ]
+    value.wire
+    ([
+       ("pendingEnemy", encode_literal_false value.pending_enemy);
+       ("progress", encode_save49_member1_progress value.progress);
+       ("version", encode_literal_54 value.version);
+       ("checkpoint", encode_save53_member0_checkpoint value.checkpoint);
+       ("setup", encode_save42_member0_setup value.setup);
+     ]
+    @
+    match value.undo with
+    | None -> if List.mem "undo" value.wire.undefined_fields then [ ("undo", undefined) ] else []
+    | Some x -> [ ("undo", encode_json_undefined x) ])
+
 let read_save2 value : save2 =
   require (Migration_reader.matches value 0) "Invalid frozen save2";
   decode_save2 value
@@ -33011,6 +33080,22 @@ let read_save53_member1 value : save53_member1 =
   require (Migration_reader.matches value 4600) "Invalid frozen save53_member1";
   decode_save53_member1 value
 
+let read_save54 value : save54 =
+  require (Migration_reader.matches value 4601) "Invalid frozen save54";
+  decode_save54 value
+
+let read_save54_member0 value : save54_member0 =
+  require (Migration_reader.matches value 4602) "Invalid frozen save54_member0";
+  decode_save54_member0 value
+
+let read_literal_54 value : literal_54 =
+  require (Migration_reader.matches value 4603) "Invalid frozen literal_54";
+  decode_literal_54 value
+
+let read_save54_member1 value : save54_member1 =
+  require (Migration_reader.matches value 4604) "Invalid frozen save54_member1";
+  decode_save54_member1 value
+
 module V2 = struct
   let of_json value : Historical_types.V2.t =
     let _ = Migration_reader.read value "Save2" in
@@ -38812,6 +38897,41 @@ and js_decode_save53_member1 value : save53_member1 =
     setup = js_decode_save42_member0_setup (field value "setup");
   }
 
+and js_decode_save54 value : save54 =
+  if Migration_reader.matches value 4602 then `Current (js_decode_save54_member0 value)
+  else if Migration_reader.matches value 4604 then `Turn (js_decode_save54_member1 value)
+  else invalid "Invalid frozen union"
+
+and js_decode_save54_member0 value : save54_member0 =
+  {
+    wire =
+      js_wire_of_json [ "pendingEnemy"; "undo"; "progress"; "version"; "checkpoint"; "setup" ] value;
+    pending_enemy = js_decode_json_boolean (field value "pendingEnemy");
+    undo = js_decode_save34_undo_member1 (field value "undo");
+    progress = js_decode_save49_member0_progress (field value "progress");
+    version = js_decode_literal_54 (field value "version");
+    checkpoint = js_decode_save53_member0_checkpoint (field value "checkpoint");
+    setup = js_decode_save42_member0_setup (field value "setup");
+  }
+
+and js_decode_literal_54 value : literal_54 = `V54
+
+and js_decode_save54_member1 value : save54_member1 =
+  {
+    wire =
+      js_wire_of_json [ "pendingEnemy"; "undo"; "progress"; "version"; "checkpoint"; "setup" ] value;
+    pending_enemy = js_decode_literal_false (field value "pendingEnemy");
+    undo =
+      (match get value "undo" with
+      | None -> None
+      | Some x when is_undefined x -> None
+      | Some x -> Some (js_decode_json_undefined x));
+    progress = js_decode_save49_member1_progress (field value "progress");
+    version = js_decode_literal_54 (field value "version");
+    checkpoint = js_decode_save53_member0_checkpoint (field value "checkpoint");
+    setup = js_decode_save42_member0_setup (field value "setup");
+  }
+
 let rec js_encode_json_number (value : json_number) : Js.Json.t = n value
 and js_encode_json_undefined (value : json_undefined) : Js.Json.t = undefined
 
@@ -42740,6 +42860,42 @@ and js_encode_save53_member1 (value : save53_member1) : Js.Json.t =
     | None -> if List.mem "undo" value.wire.undefined_fields then [ ("undo", undefined) ] else []
     | Some x -> [ ("undo", js_encode_json_undefined x) ])
 
+and js_encode_save54 (value : save54) : Js.Json.t =
+  match value with
+  | `Current x -> js_encode_save54_member0 x
+  | `Turn x -> js_encode_save54_member1 x
+
+and js_encode_save54_member0 (value : save54_member0) : Js.Json.t =
+  js_wire_to_json
+    ~known:[ "pendingEnemy"; "undo"; "progress"; "version"; "checkpoint"; "setup" ]
+    value.wire
+    [
+      ("pendingEnemy", js_encode_json_boolean value.pending_enemy);
+      ("undo", js_encode_save34_undo_member1 value.undo);
+      ("progress", js_encode_save49_member0_progress value.progress);
+      ("version", js_encode_literal_54 value.version);
+      ("checkpoint", js_encode_save53_member0_checkpoint value.checkpoint);
+      ("setup", js_encode_save42_member0_setup value.setup);
+    ]
+
+and js_encode_literal_54 (value : literal_54) : Js.Json.t = Js.Json.parseExn "54"
+
+and js_encode_save54_member1 (value : save54_member1) : Js.Json.t =
+  js_wire_to_json
+    ~known:[ "pendingEnemy"; "undo"; "progress"; "version"; "checkpoint"; "setup" ]
+    value.wire
+    ([
+       ("pendingEnemy", js_encode_literal_false value.pending_enemy);
+       ("progress", js_encode_save49_member1_progress value.progress);
+       ("version", js_encode_literal_54 value.version);
+       ("checkpoint", js_encode_save53_member0_checkpoint value.checkpoint);
+       ("setup", js_encode_save42_member0_setup value.setup);
+     ]
+    @
+    match value.undo with
+    | None -> if List.mem "undo" value.wire.undefined_fields then [ ("undo", undefined) ] else []
+    | Some x -> [ ("undo", js_encode_json_undefined x) ])
+
 module V49 = struct
   let of_json value : Historical_types.V49.t =
     let _ = Migration_reader.read value "Save49" in
@@ -42871,6 +43027,37 @@ module V53 = struct
     js_decode_save53 value
 
   let to_json = js_encode_save53
+  let current_entry_to_json = js_encode_save49_member0_progress_entry
+
+  let current_entry_of_json value =
+    require (Migration_reader.matches value 4240) "Invalid frozen state or change";
+    js_decode_save49_member0_progress_entry value
+
+  let turn_entry_to_json = js_encode_history5_entries_item
+
+  let turn_entry_of_json value =
+    require (Migration_reader.matches value 4580) "Invalid frozen state or change";
+    js_decode_history5_entries_item value
+
+  let current_state_to_json = js_encode_save53_member0_checkpoint_state
+
+  let current_state_of_json value =
+    require (Migration_reader.matches value 4587) "Invalid frozen state or change";
+    js_decode_save53_member0_checkpoint_state value
+
+  let current_changes_item_to_json = js_encode_save34_undo_member1_item_changes_item
+
+  let current_changes_item_of_json value =
+    require (Migration_reader.matches value 4232) "Invalid frozen state or change";
+    js_decode_save34_undo_member1_item_changes_item value
+end
+
+module V54 = struct
+  let of_json value : Historical_types.V54.t =
+    let _ = Migration_reader.read value "Save54" in
+    js_decode_save54 value
+
+  let to_json = js_encode_save54
   let current_entry_to_json = js_encode_save49_member0_progress_entry
 
   let current_entry_of_json value =

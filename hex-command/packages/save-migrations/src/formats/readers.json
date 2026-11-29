@@ -59,7 +59,8 @@
     "Save50": 3758,
     "Save51": 4159,
     "Save52": 4224,
-    "Save53": 4583
+    "Save53": 4583,
+    "Save54": 4601
   },
   "shapes": [
     {
@@ -53549,6 +53550,75 @@
         },
         "version": {
           "type": 4585,
+          "optional": false
+        },
+        "checkpoint": {
+          "type": 4586,
+          "optional": false
+        },
+        "setup": {
+          "type": 4543,
+          "optional": false
+        }
+      }
+    },
+    {
+      "kind": "union",
+      "members": [
+        4602,
+        4604
+      ]
+    },
+    {
+      "kind": "object",
+      "properties": {
+        "pendingEnemy": {
+          "type": 4226,
+          "optional": false
+        },
+        "undo": {
+          "type": 4227,
+          "optional": false
+        },
+        "progress": {
+          "type": 4239,
+          "optional": false
+        },
+        "version": {
+          "type": 4603,
+          "optional": false
+        },
+        "checkpoint": {
+          "type": 4586,
+          "optional": false
+        },
+        "setup": {
+          "type": 4543,
+          "optional": false
+        }
+      }
+    },
+    {
+      "kind": "literal",
+      "value": 54
+    },
+    {
+      "kind": "object",
+      "properties": {
+        "pendingEnemy": {
+          "type": 4578,
+          "optional": false
+        },
+        "undo": {
+          "type": 4549,
+          "optional": true
+        },
+        "progress": {
+          "type": 4579,
+          "optional": false
+        },
+        "version": {
+          "type": 4603,
           "optional": false
         },
         "checkpoint": {
