@@ -1469,7 +1469,60 @@
     },
     "cut-groves": {
       "diplomacy": ["unrestricted"],
-      "routes": {}
+      "routes": {
+        "spare": {
+          "stages": {}
+        },
+        "kill": {
+          "stages": {
+            "groves-inquiry": {
+              "scriptConditions": {
+                "victory-dain-spared": {
+                  "always": false
+                }
+              },
+              "scriptEvents": [
+                {
+                  "id": "simulation-kill-dain",
+                  "when": {
+                    "flag": "dain-killed"
+                  },
+                  "objective": {
+                    "faction": "player",
+                    "label": "Defeat Captain Dain",
+                    "optional": false,
+                    "visibleWhen": {
+                      "always": true
+                    },
+                    "intent": {
+                      "defeat": {
+                        "side": "enemy",
+                        "character": "dain",
+                        "role": null,
+                        "faction": null,
+                        "unitType": null,
+                        "unitTypes": [],
+                        "aiGroup": null,
+                        "retreating": null
+                      }
+                    },
+                    "playerMarker": null,
+                    "id": null,
+                    "preserveLives": null,
+                    "availableWhen": null,
+                    "satisfiedWhen": null
+                  },
+                  "actions": [],
+                  "observer": null,
+                  "remembers": true,
+                  "priority": 0
+                }
+              ],
+              "ignoreOptionalWhen": null
+            }
+          }
+        }
+      }
     }
   },
   "escalationFlags": {}
