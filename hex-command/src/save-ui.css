@@ -807,14 +807,26 @@
   width: 13px;
   height: 13px;
 }
+.repair-window .window-content {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 0;
+}
+.repair-window .repair-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 0 20px 16px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
 .repair-style footer {
-  position: sticky;
-  bottom: 0;
+  flex-shrink: 0;
   background: var(--surface);
   border-top: 1px solid var(--line);
-  margin: 14px -20px -20px;
+  margin: 0;
   padding: 11px 20px 14px;
-  z-index: 1;
 }
 
 /* The upstream setup tabs begin below the shared window header. */
