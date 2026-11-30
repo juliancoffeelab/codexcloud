@@ -1,61 +1,47 @@
 {
-  "subtitle": "Inspect the three fortified timber camps.",
-  "briefing": "Fresh axe-blazes scar the sacred groves. Captain Dain’s spearmen have marched off the road demanding answers for dead timber workers. Three fortified logging camps sit behind his line—reach all three to see what the crews were really doing here.",
+  "subtitle": "Slip past Dain’s river cordon to inspect the three timber forts behind his line.",
+  "briefing": "Fresh axe-blazes scar the sacred groves just as Captain Dain blocks the river crossing on an official inquiry into slain workers. Get past his cordon—through the flanking woods or straight across the bridge—and inspect all three timber forts behind his line.",
+  "debrief": "All three forts told the same ugly story: shorted pay, a wage strike, and hired knives by the lime-pit.",
   "hints": [
-    "Thorncallers vanish into forest tiles with Forestcloak unless an enemy steps right beside them."
+    "Thorncallers stay concealed in forest hexes unless an enemy stands adjacent or they attack. Use the wooded north and south fords to slip behind Dain’s line.",
+    "Boars deal impact damage, bypassing the blade and pierce resistance of human spearmen."
   ],
   "intro": [
     {
-      "portrait": "fox-spearguard-l2",
-      "text": "Fresh axe-blazes on the third ring. They didn’t stop at the road.",
+      "portrait": "wildkeeper",
+      "text": "Fresh axe-blazes on the sacred trunks—cut clean since dawn. Someone has been felling past the road markers.",
       "character": "renn",
       "speaker": null,
       "sound": null
     },
     {
       "portrait": "commander",
-      "text": "Hold where you stand. Timber crews were cut down in these woods. This is an official inquiry—step aside.",
+      "text": "Stand clear of the bridge! Three timber workers were found butchered near these groves. This is an official inquiry—step aside.",
       "character": "dain",
       "speaker": null,
       "sound": null
     },
     {
-      "portrait": "fox-spearguard-l2",
-      "text": "Step off. The old charter gives your road the gravel, not our groves.",
-      "character": "renn",
+      "portrait": "fox-spearguard",
+      "text": "Official? Under the old charter your axes stay east of the river! You hack our sacred bark and then wave spears at us?",
+      "character": "bram",
       "speaker": null,
       "sound": null
     },
     {
       "portrait": "commander",
-      "text": "The charter doesn’t let you butcher work crews in the trees.",
+      "text": "The charter doesn’t give your pack license to slaughter our crews. Hold the crossing!",
       "character": "dain",
       "speaker": null,
       "sound": null
     },
     {
-      "portrait": "fox-spearguard-l2",
-      "text": "And it doesn’t let you put an axe to sacred bark. Step one foot past those stumps and you’ll leave in pieces.",
-      "character": "renn",
-      "speaker": null,
-      "sound": null
-    },
-    {
-      "portrait": "thorncaller",
-      "text": "Three timber forts sit behind his spears. Keep to the brush and tear them open—or break his line first.",
-      "character": "tala",
-      "speaker": null,
-      "sound": null
-    }
-  ],
-  "victory": [
-    {
-      "portrait": "fox-spearguard-l2",
-      "text": "Three camps, and every mark points back to their own foreman—not the groves.",
+      "portrait": "wildkeeper",
+      "text": "Easy, Bram—if our folk didn’t kill those workers, someone else did. Their three timber forts sit right behind Dain’s line. Slip through the woods around his spears—or break his cordon—and see what they’re hiding in those camps.",
       "character": "renn",
       "speaker": null,
       "sound": null
     }
   ],
-  "debrief": "All three fortified logging camps were inspected, exposing the foreman’s slaughter of his own unpaid crews."
+  "victory": []
 }

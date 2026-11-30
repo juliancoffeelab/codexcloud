@@ -35,34 +35,14 @@
         "kind": "human"
       },
       "palette": "player",
-      "gold": 20,
-      "recruits": [
-        {
-          "unit": "fox-spearguard",
-          "cost": null
-        },
-        {
-          "unit": "thorncaller",
-          "cost": null
-        },
-        {
-          "unit": "wolf",
-          "cost": null
-        },
-        {
-          "unit": "boar",
-          "cost": null
-        }
-      ],
+      "gold": 0,
+      "recruits": [],
       "units": [
         {
-          "type": "fox-spearguard-l2",
+          "type": "wildkeeper",
           "role": "leader",
           "character": "renn",
-          "tile": {
-            "col": 2,
-            "row": 10
-          },
+          "tile": { "col": 2, "row": 10 },
           "id": "u1",
           "hp": "full",
           "items": [],
@@ -75,13 +55,10 @@
           "rebuilding": null
         },
         {
-          "type": "thorncaller",
+          "type": "fox-spearguard",
           "role": null,
-          "character": "tala",
-          "tile": {
-            "col": 3,
-            "row": 9
-          },
+          "character": "bram",
+          "tile": { "col": 4, "row": 10 },
           "id": "u2",
           "hp": "full",
           "items": [],
@@ -96,12 +73,25 @@
         {
           "type": "thorncaller",
           "role": null,
-          "character": null,
-          "tile": {
-            "col": 3,
-            "row": 11
-          },
+          "character": "tala",
+          "tile": { "col": 3, "row": 8 },
           "id": "u3",
+          "hp": "full",
+          "items": [],
+          "perceptionEffects": [],
+          "aiGroup": null,
+          "moved": false,
+          "attackSpent": false,
+          "experience": 0,
+          "retreating": null,
+          "rebuilding": null
+        },
+        {
+          "type": "thorncaller",
+          "role": null,
+          "character": null,
+          "tile": { "col": 3, "row": 12 },
+          "id": "u4",
           "hp": "full",
           "items": [],
           "perceptionEffects": [],
@@ -116,11 +106,24 @@
           "type": "fox-spearguard",
           "role": null,
           "character": null,
-          "tile": {
-            "col": 4,
-            "row": 10
-          },
-          "id": "u4",
+          "tile": { "col": 3, "row": 10 },
+          "id": "u5",
+          "hp": "full",
+          "items": [],
+          "perceptionEffects": [],
+          "aiGroup": null,
+          "moved": false,
+          "attackSpent": false,
+          "experience": 0,
+          "retreating": null,
+          "rebuilding": null
+        },
+        {
+          "type": "boar",
+          "role": null,
+          "character": null,
+          "tile": { "col": 4, "row": 11 },
+          "id": "u6",
           "hp": "full",
           "items": [],
           "perceptionEffects": [],
@@ -135,11 +138,8 @@
           "type": "wolf",
           "role": null,
           "character": null,
-          "tile": {
-            "col": 4,
-            "row": 8
-          },
-          "id": "u5",
+          "tile": { "col": 4, "row": 9 },
+          "id": "u7",
           "hp": "full",
           "items": [],
           "perceptionEffects": [],
@@ -167,69 +167,47 @@
         "policy": null
       },
       "palette": "enemy",
-      "gold": 22,
-      "recruits": [
-        {
-          "unit": "spearman",
-          "cost": null
-        },
-        {
-          "unit": "archer",
-          "cost": null
-        },
-        {
-          "unit": "scout",
-          "cost": null
-        }
-      ],
+      "gold": 0,
+      "recruits": [],
       "units": [
         {
           "type": "commander",
           "role": "leader",
           "character": "dain",
-          "tile": {
-            "col": 21,
-            "row": 10
-          },
-          "id": "u6",
-          "hp": "full",
-          "items": [],
-          "perceptionEffects": [],
-          "aiGroup": null,
-          "moved": false,
-          "attackSpent": false,
-          "experience": 0,
-          "retreating": null,
-          "rebuilding": null
-        },
-        {
-          "type": "spearman",
-          "role": null,
-          "character": null,
-          "tile": {
-            "col": 19,
-            "row": 9
-          },
-          "id": "u7",
-          "hp": "full",
-          "items": [],
-          "perceptionEffects": [],
-          "aiGroup": null,
-          "moved": false,
-          "attackSpent": false,
-          "experience": 0,
-          "retreating": null,
-          "rebuilding": null
-        },
-        {
-          "type": "spearman",
-          "role": null,
-          "character": null,
-          "tile": {
-            "col": 19,
-            "row": 11
-          },
+          "tile": { "col": 12, "row": 10 },
           "id": "u8",
+          "hp": "full",
+          "items": [],
+          "perceptionEffects": [],
+          "aiGroup": null,
+          "moved": false,
+          "attackSpent": false,
+          "experience": 0,
+          "retreating": null,
+          "rebuilding": null
+        },
+        {
+          "type": "spearman",
+          "role": null,
+          "character": null,
+          "tile": { "col": 11, "row": 9 },
+          "id": "u9",
+          "hp": "full",
+          "items": [],
+          "perceptionEffects": [],
+          "aiGroup": null,
+          "moved": false,
+          "attackSpent": false,
+          "experience": 0,
+          "retreating": null,
+          "rebuilding": null
+        },
+        {
+          "type": "spearman",
+          "role": null,
+          "character": null,
+          "tile": { "col": 11, "row": 11 },
+          "id": "u10",
           "hp": "full",
           "items": [],
           "perceptionEffects": [],
@@ -244,48 +222,7 @@
           "type": "archer",
           "role": null,
           "character": null,
-          "tile": {
-            "col": 20,
-            "row": 10
-          },
-          "id": "u9",
-          "hp": "full",
-          "items": [],
-          "perceptionEffects": [],
-          "aiGroup": null,
-          "moved": false,
-          "attackSpent": false,
-          "experience": 0,
-          "retreating": null,
-          "rebuilding": null
-        },
-        {
-          "type": "scout",
-          "role": null,
-          "character": null,
-          "tile": {
-            "col": 18,
-            "row": 6
-          },
-          "id": "u10",
-          "hp": "full",
-          "items": [],
-          "perceptionEffects": [],
-          "aiGroup": null,
-          "moved": false,
-          "attackSpent": false,
-          "experience": 0,
-          "retreating": null,
-          "rebuilding": null
-        },
-        {
-          "type": "scout",
-          "role": null,
-          "character": null,
-          "tile": {
-            "col": 18,
-            "row": 14
-          },
+          "tile": { "col": 13, "row": 10 },
           "id": "u11",
           "hp": "full",
           "items": [],
@@ -298,13 +235,10 @@
           "rebuilding": null
         },
         {
-          "type": "spearman",
+          "type": "scout",
           "role": null,
           "character": null,
-          "tile": {
-            "col": 11,
-            "row": 3
-          },
+          "tile": { "col": 12, "row": 6 },
           "id": "u12",
           "hp": "full",
           "items": [],
@@ -317,13 +251,10 @@
           "rebuilding": null
         },
         {
-          "type": "spearman",
+          "type": "scout",
           "role": null,
           "character": null,
-          "tile": {
-            "col": 12,
-            "row": 10
-          },
+          "tile": { "col": 12, "row": 14 },
           "id": "u13",
           "hp": "full",
           "items": [],
@@ -339,11 +270,40 @@
           "type": "spearman",
           "role": null,
           "character": null,
-          "tile": {
-            "col": 12,
-            "row": 16
-          },
+          "tile": { "col": 18, "row": 3 },
           "id": "u14",
+          "hp": "full",
+          "items": [],
+          "perceptionEffects": [],
+          "aiGroup": null,
+          "moved": false,
+          "attackSpent": false,
+          "experience": 0,
+          "retreating": null,
+          "rebuilding": null
+        },
+        {
+          "type": "spearman",
+          "role": null,
+          "character": null,
+          "tile": { "col": 20, "row": 10 },
+          "id": "u15",
+          "hp": "full",
+          "items": [],
+          "perceptionEffects": [],
+          "aiGroup": null,
+          "moved": false,
+          "attackSpent": false,
+          "experience": 0,
+          "retreating": null,
+          "rebuilding": null
+        },
+        {
+          "type": "spearman",
+          "role": null,
+          "character": null,
+          "tile": { "col": 18, "row": 16 },
+          "id": "u16",
           "hp": "full",
           "items": [],
           "perceptionEffects": [],
@@ -368,7 +328,7 @@
   "round": 1,
   "turn": "player",
   "log": [
-    "Inspect the three timber camps and uncover who killed the workers."
+    "Slip past Captain Dain’s cordon—or break through it—and inspect all three timber forts behind his line."
   ],
   "combatRng": 410101
 }

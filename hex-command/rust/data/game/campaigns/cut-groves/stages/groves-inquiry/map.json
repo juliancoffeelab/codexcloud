@@ -3,7 +3,7 @@
   "mapRevision": 1,
   "revision": 1,
   "name": "Axe Marks in the Grove",
-  "description": "Sacred woodland groves bordering three fortified timber camps and Captain Dain\u2019s eastern road post.",
+  "description": "Sacred woodland groves west of a river cordon held by Captain Dain, with three fortified timber camps hidden behind his line.",
   "cols": 24,
   "rows": 20,
   "lighting": {
@@ -86,9 +86,9 @@
     {
       "col": 7,
       "row": 0,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
@@ -102,9 +102,9 @@
     {
       "col": 9,
       "row": 0,
-      "terrain": "plains",
+      "terrain": "water",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "dark-water",
       "environmentEffects": []
     },
     {
@@ -158,41 +158,41 @@
     {
       "col": 16,
       "row": 0,
-      "terrain": "shallow-water",
+      "terrain": "plains",
       "owner": null,
-      "floor": "shallow-water",
+      "floor": "green-plain",
       "environmentEffects": []
     },
     {
       "col": 17,
       "row": 0,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
       "col": 18,
       "row": 0,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
       "col": 19,
       "row": 0,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
       "col": 20,
       "row": 0,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
@@ -278,9 +278,9 @@
     {
       "col": 7,
       "row": 1,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
@@ -294,9 +294,9 @@
     {
       "col": 9,
       "row": 1,
-      "terrain": "plains",
+      "terrain": "water",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "dark-water",
       "environmentEffects": []
     },
     {
@@ -350,9 +350,9 @@
     {
       "col": 16,
       "row": 1,
-      "terrain": "shallow-water",
+      "terrain": "plains",
       "owner": null,
-      "floor": "shallow-water",
+      "floor": "green-plain",
       "environmentEffects": []
     },
     {
@@ -382,17 +382,17 @@
     {
       "col": 20,
       "row": 1,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
       "col": 21,
       "row": 1,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
@@ -486,13 +486,85 @@
     {
       "col": 9,
       "row": 2,
+      "terrain": "water",
+      "owner": null,
+      "floor": "dark-water",
+      "environmentEffects": []
+    },
+    {
+      "col": 10,
+      "row": 2,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 11,
+      "row": 2,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 12,
+      "row": 2,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 13,
+      "row": 2,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 14,
+      "row": 2,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 15,
+      "row": 2,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 16,
+      "row": 2,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 17,
+      "row": 2,
       "terrain": "plains",
       "owner": null,
       "floor": "green-plain",
       "environmentEffects": []
     },
     {
-      "col": 10,
+      "col": 18,
+      "row": 2,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 19,
       "row": 2,
       "terrain": "village",
       "owner": "enemy",
@@ -501,81 +573,9 @@
       "connections": []
     },
     {
-      "col": 11,
-      "row": 2,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 12,
-      "row": 2,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 13,
-      "row": 2,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 14,
-      "row": 2,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 15,
-      "row": 2,
-      "terrain": "shallow-water",
-      "owner": null,
-      "floor": "shallow-water",
-      "environmentEffects": []
-    },
-    {
-      "col": 16,
-      "row": 2,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 17,
-      "row": 2,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 18,
-      "row": 2,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 19,
-      "row": 2,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
       "col": 20,
       "row": 2,
-      "terrain": "hill",
+      "terrain": "plains",
       "owner": null,
       "floor": "green-plain",
       "environmentEffects": []
@@ -583,7 +583,7 @@
     {
       "col": 21,
       "row": 2,
-      "terrain": "hill",
+      "terrain": "plains",
       "owner": null,
       "floor": "green-plain",
       "environmentEffects": []
@@ -591,7 +591,7 @@
     {
       "col": 22,
       "row": 2,
-      "terrain": "hill",
+      "terrain": "plains",
       "owner": null,
       "floor": "green-plain",
       "environmentEffects": []
@@ -599,7 +599,7 @@
     {
       "col": 23,
       "row": 2,
-      "terrain": "hill",
+      "terrain": "plains",
       "owner": null,
       "floor": "green-plain",
       "environmentEffects": []
@@ -679,268 +679,6 @@
     {
       "col": 9,
       "row": 3,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 10,
-      "row": 3,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 11,
-      "row": 3,
-      "terrain": "fort",
-      "owner": "enemy",
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "id": "camp-north"
-    },
-    {
-      "col": 12,
-      "row": 3,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "w",
-        "se",
-        "sw"
-      ]
-    },
-    {
-      "col": 13,
-      "row": 3,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 14,
-      "row": 3,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 15,
-      "row": 3,
-      "terrain": "shallow-water",
-      "owner": null,
-      "floor": "shallow-water",
-      "environmentEffects": []
-    },
-    {
-      "col": 16,
-      "row": 3,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 17,
-      "row": 3,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 18,
-      "row": 3,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 19,
-      "row": 3,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 20,
-      "row": 3,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 21,
-      "row": 3,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 22,
-      "row": 3,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 23,
-      "row": 3,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 0,
-      "row": 4,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 1,
-      "row": 4,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 2,
-      "row": 4,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 3,
-      "row": 4,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 4,
-      "row": 4,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 5,
-      "row": 4,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 6,
-      "row": 4,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 7,
-      "row": 4,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 8,
-      "row": 4,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 9,
-      "row": 4,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 10,
-      "row": 4,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 11,
-      "row": 4,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 12,
-      "row": 4,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "e",
-        "ne",
-        "nw"
-      ]
-    },
-    {
-      "col": 13,
-      "row": 4,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "e",
-        "w",
-        "nw",
-        "se"
-      ]
-    },
-    {
-      "col": 14,
-      "row": 4,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": [],
-      "connections": [
-        "e",
-        "w",
-        "sw"
-      ]
-    },
-    {
-      "col": 15,
-      "row": 4,
       "terrain": "ford",
       "owner": null,
       "floor": "shallow-water",
@@ -951,357 +689,8 @@
       ]
     },
     {
-      "col": 16,
-      "row": 4,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "w"
-      ]
-    },
-    {
-      "col": 17,
-      "row": 4,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 18,
-      "row": 4,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 19,
-      "row": 4,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 20,
-      "row": 4,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 21,
-      "row": 4,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 22,
-      "row": 4,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 23,
-      "row": 4,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 0,
-      "row": 5,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 1,
-      "row": 5,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 2,
-      "row": 5,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 3,
-      "row": 5,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 4,
-      "row": 5,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 5,
-      "row": 5,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 6,
-      "row": 5,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 7,
-      "row": 5,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 8,
-      "row": 5,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 9,
-      "row": 5,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
       "col": 10,
-      "row": 5,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 11,
-      "row": 5,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 12,
-      "row": 5,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 13,
-      "row": 5,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": [],
-      "connections": [
-        "ne",
-        "nw",
-        "se"
-      ]
-    },
-    {
-      "col": 14,
-      "row": 5,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 15,
-      "row": 5,
-      "terrain": "shallow-water",
-      "owner": null,
-      "floor": "shallow-water",
-      "environmentEffects": []
-    },
-    {
-      "col": 16,
-      "row": 5,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 17,
-      "row": 5,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "se"
-      ]
-    },
-    {
-      "col": 18,
-      "row": 5,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 19,
-      "row": 5,
-      "terrain": "village",
-      "owner": "enemy",
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": []
-    },
-    {
-      "col": 20,
-      "row": 5,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 21,
-      "row": 5,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 22,
-      "row": 5,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 23,
-      "row": 5,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 0,
-      "row": 6,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 1,
-      "row": 6,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 2,
-      "row": 6,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 3,
-      "row": 6,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 4,
-      "row": 6,
-      "terrain": "village",
-      "owner": "player",
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": []
-    },
-    {
-      "col": 5,
-      "row": 6,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 6,
-      "row": 6,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 7,
-      "row": 6,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 8,
-      "row": 6,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 9,
-      "row": 6,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 10,
-      "row": 6,
+      "row": 3,
       "terrain": "forest",
       "owner": null,
       "floor": "green-forest",
@@ -1309,7 +698,7 @@
     },
     {
       "col": 11,
-      "row": 6,
+      "row": 3,
       "terrain": "forest",
       "owner": null,
       "floor": "green-forest",
@@ -1317,7 +706,7 @@
     },
     {
       "col": 12,
-      "row": 6,
+      "row": 3,
       "terrain": "forest",
       "owner": null,
       "floor": "green-forest",
@@ -1325,7 +714,7 @@
     },
     {
       "col": 13,
-      "row": 6,
+      "row": 3,
       "terrain": "forest",
       "owner": null,
       "floor": "green-forest",
@@ -1333,19 +722,15 @@
     },
     {
       "col": 14,
-      "row": 6,
-      "terrain": "road",
+      "row": 3,
+      "terrain": "forest",
       "owner": null,
       "floor": "green-forest",
-      "environmentEffects": [],
-      "connections": [
-        "nw",
-        "se"
-      ]
+      "environmentEffects": []
     },
     {
       "col": 15,
-      "row": 6,
+      "row": 3,
       "terrain": "forest",
       "owner": null,
       "floor": "green-forest",
@@ -1353,15 +738,15 @@
     },
     {
       "col": 16,
-      "row": 6,
-      "terrain": "shallow-water",
+      "row": 3,
+      "terrain": "forest",
       "owner": null,
-      "floor": "shallow-water",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
       "col": 17,
-      "row": 6,
+      "row": 3,
       "terrain": "plains",
       "owner": null,
       "floor": "green-plain",
@@ -1369,806 +754,1268 @@
     },
     {
       "col": 18,
-      "row": 6,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "nw",
-        "se"
-      ]
-    },
-    {
-      "col": 19,
-      "row": 6,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 20,
-      "row": 6,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 21,
-      "row": 6,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 22,
-      "row": 6,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 23,
-      "row": 6,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 0,
-      "row": 7,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 1,
-      "row": 7,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 2,
-      "row": 7,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 3,
-      "row": 7,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 4,
-      "row": 7,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 5,
-      "row": 7,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 6,
-      "row": 7,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 7,
-      "row": 7,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 8,
-      "row": 7,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 9,
-      "row": 7,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 10,
-      "row": 7,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 11,
-      "row": 7,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 12,
-      "row": 7,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 13,
-      "row": 7,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 14,
-      "row": 7,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": [],
-      "connections": [
-        "nw",
-        "sw"
-      ]
-    },
-    {
-      "col": 15,
-      "row": 7,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 16,
-      "row": 7,
-      "terrain": "water",
-      "owner": null,
-      "floor": "dark-water",
-      "environmentEffects": []
-    },
-    {
-      "col": 17,
-      "row": 7,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 18,
-      "row": 7,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "nw",
-        "sw"
-      ]
-    },
-    {
-      "col": 19,
-      "row": 7,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 20,
-      "row": 7,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 21,
-      "row": 7,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 22,
-      "row": 7,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 23,
-      "row": 7,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 0,
-      "row": 8,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 1,
-      "row": 8,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 2,
-      "row": 8,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 3,
-      "row": 8,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 4,
-      "row": 8,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 5,
-      "row": 8,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 6,
-      "row": 8,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 7,
-      "row": 8,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 8,
-      "row": 8,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 9,
-      "row": 8,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 10,
-      "row": 8,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 11,
-      "row": 8,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 12,
-      "row": 8,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 13,
-      "row": 8,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 14,
-      "row": 8,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": [],
-      "connections": [
-        "ne",
-        "se"
-      ]
-    },
-    {
-      "col": 15,
-      "row": 8,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 16,
-      "row": 8,
-      "terrain": "water",
-      "owner": null,
-      "floor": "dark-water",
-      "environmentEffects": []
-    },
-    {
-      "col": 17,
-      "row": 8,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 18,
-      "row": 8,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "ne",
-        "se"
-      ]
-    },
-    {
-      "col": 19,
-      "row": 8,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 20,
-      "row": 8,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 21,
-      "row": 8,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 22,
-      "row": 8,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 23,
-      "row": 8,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 0,
-      "row": 9,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 1,
-      "row": 9,
-      "terrain": "grove",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 2,
-      "row": 9,
-      "terrain": "grove",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 3,
-      "row": 9,
-      "terrain": "grove",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 4,
-      "row": 9,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 5,
-      "row": 9,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 6,
-      "row": 9,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 7,
-      "row": 9,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 8,
-      "row": 9,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 9,
-      "row": 9,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 10,
-      "row": 9,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 11,
-      "row": 9,
-      "terrain": "village",
-      "owner": "enemy",
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "sw"
-      ]
-    },
-    {
-      "col": 12,
-      "row": 9,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 13,
-      "row": 9,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 14,
-      "row": 9,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "nw",
-        "se",
-        "sw"
-      ]
-    },
-    {
-      "col": 15,
-      "row": 9,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 16,
-      "row": 9,
-      "terrain": "water",
-      "owner": null,
-      "floor": "dark-water",
-      "environmentEffects": []
-    },
-    {
-      "col": 17,
-      "row": 9,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 18,
-      "row": 9,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "nw",
-        "se",
-        "sw"
-      ]
-    },
-    {
-      "col": 19,
-      "row": 9,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 20,
-      "row": 9,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 21,
-      "row": 9,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 22,
-      "row": 9,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 23,
-      "row": 9,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 0,
-      "row": 10,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 1,
-      "row": 10,
-      "terrain": "grove",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 2,
-      "row": 10,
-      "terrain": "keep",
-      "owner": "player",
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "id": "player-keep"
-    },
-    {
-      "col": 3,
-      "row": 10,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "e",
-        "w"
-      ]
-    },
-    {
-      "col": 4,
-      "row": 10,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "e",
-        "w"
-      ]
-    },
-    {
-      "col": 5,
-      "row": 10,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "e",
-        "w"
-      ]
-    },
-    {
-      "col": 6,
-      "row": 10,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": [],
-      "connections": [
-        "e",
-        "w"
-      ]
-    },
-    {
-      "col": 7,
-      "row": 10,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "e",
-        "w"
-      ]
-    },
-    {
-      "col": 8,
-      "row": 10,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "e",
-        "w"
-      ]
-    },
-    {
-      "col": 9,
-      "row": 10,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": [],
-      "connections": [
-        "e",
-        "w"
-      ]
-    },
-    {
-      "col": 10,
-      "row": 10,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "e",
-        "w"
-      ]
-    },
-    {
-      "col": 11,
-      "row": 10,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "e",
-        "w",
-        "ne"
-      ]
-    },
-    {
-      "col": 12,
-      "row": 10,
+      "row": 3,
       "terrain": "fort",
       "owner": "enemy",
       "floor": "green-plain",
       "environmentEffects": [],
-      "id": "camp-center"
+      "id": "camp-north"
+    },
+    {
+      "col": 19,
+      "row": 3,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 20,
+      "row": 3,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 21,
+      "row": 3,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 22,
+      "row": 3,
+      "terrain": "hill",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 23,
+      "row": 3,
+      "terrain": "hill",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 0,
+      "row": 4,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 1,
+      "row": 4,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 2,
+      "row": 4,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 3,
+      "row": 4,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 4,
+      "row": 4,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 5,
+      "row": 4,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 6,
+      "row": 4,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 7,
+      "row": 4,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 8,
+      "row": 4,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 9,
+      "row": 4,
+      "terrain": "water",
+      "owner": null,
+      "floor": "dark-water",
+      "environmentEffects": []
+    },
+    {
+      "col": 10,
+      "row": 4,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 11,
+      "row": 4,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 12,
+      "row": 4,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
     },
     {
       "col": 13,
+      "row": 4,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 14,
+      "row": 4,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 15,
+      "row": 4,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 16,
+      "row": 4,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 17,
+      "row": 4,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 18,
+      "row": 4,
+      "terrain": "road",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": [],
+      "connections": [
+        "ne",
+        "sw"
+      ]
+    },
+    {
+      "col": 19,
+      "row": 4,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 20,
+      "row": 4,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 21,
+      "row": 4,
+      "terrain": "hill",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 22,
+      "row": 4,
+      "terrain": "hill",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 23,
+      "row": 4,
+      "terrain": "hill",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 0,
+      "row": 5,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 1,
+      "row": 5,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 2,
+      "row": 5,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 3,
+      "row": 5,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 4,
+      "row": 5,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 5,
+      "row": 5,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 6,
+      "row": 5,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 7,
+      "row": 5,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 8,
+      "row": 5,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 9,
+      "row": 5,
+      "terrain": "water",
+      "owner": null,
+      "floor": "dark-water",
+      "environmentEffects": []
+    },
+    {
+      "col": 10,
+      "row": 5,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 11,
+      "row": 5,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 12,
+      "row": 5,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 13,
+      "row": 5,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 14,
+      "row": 5,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 15,
+      "row": 5,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 16,
+      "row": 5,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 17,
+      "row": 5,
+      "terrain": "road",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": [],
+      "connections": [
+        "ne",
+        "sw"
+      ]
+    },
+    {
+      "col": 18,
+      "row": 5,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 19,
+      "row": 5,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 20,
+      "row": 5,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 21,
+      "row": 5,
+      "terrain": "hill",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 22,
+      "row": 5,
+      "terrain": "hill",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 23,
+      "row": 5,
+      "terrain": "hill",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 0,
+      "row": 6,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 1,
+      "row": 6,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 2,
+      "row": 6,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 3,
+      "row": 6,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 4,
+      "row": 6,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 5,
+      "row": 6,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 6,
+      "row": 6,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 7,
+      "row": 6,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 8,
+      "row": 6,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 9,
+      "row": 6,
+      "terrain": "water",
+      "owner": null,
+      "floor": "dark-water",
+      "environmentEffects": []
+    },
+    {
+      "col": 10,
+      "row": 6,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 11,
+      "row": 6,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 12,
+      "row": 6,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 13,
+      "row": 6,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 14,
+      "row": 6,
+      "terrain": "hill",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 15,
+      "row": 6,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 16,
+      "row": 6,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 17,
+      "row": 6,
+      "terrain": "road",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": [],
+      "connections": [
+        "ne",
+        "sw"
+      ]
+    },
+    {
+      "col": 18,
+      "row": 6,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 19,
+      "row": 6,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 20,
+      "row": 6,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 21,
+      "row": 6,
+      "terrain": "hill",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 22,
+      "row": 6,
+      "terrain": "hill",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 23,
+      "row": 6,
+      "terrain": "hill",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 0,
+      "row": 7,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 1,
+      "row": 7,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 2,
+      "row": 7,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 3,
+      "row": 7,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 4,
+      "row": 7,
+      "terrain": "village",
+      "owner": "player",
+      "floor": "green-plain",
+      "environmentEffects": [],
+      "connections": []
+    },
+    {
+      "col": 5,
+      "row": 7,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 6,
+      "row": 7,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 7,
+      "row": 7,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 8,
+      "row": 7,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 9,
+      "row": 7,
+      "terrain": "water",
+      "owner": null,
+      "floor": "dark-water",
+      "environmentEffects": []
+    },
+    {
+      "col": 10,
+      "row": 7,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 11,
+      "row": 7,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 12,
+      "row": 7,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 13,
+      "row": 7,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 14,
+      "row": 7,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 15,
+      "row": 7,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 16,
+      "row": 7,
+      "terrain": "road",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": [],
+      "connections": [
+        "ne",
+        "sw"
+      ]
+    },
+    {
+      "col": 17,
+      "row": 7,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 18,
+      "row": 7,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 19,
+      "row": 7,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 20,
+      "row": 7,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 21,
+      "row": 7,
+      "terrain": "hill",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 22,
+      "row": 7,
+      "terrain": "hill",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 23,
+      "row": 7,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 0,
+      "row": 8,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 1,
+      "row": 8,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 2,
+      "row": 8,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 3,
+      "row": 8,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 4,
+      "row": 8,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 5,
+      "row": 8,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 6,
+      "row": 8,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 7,
+      "row": 8,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 8,
+      "row": 8,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 9,
+      "row": 8,
+      "terrain": "water",
+      "owner": null,
+      "floor": "dark-water",
+      "environmentEffects": []
+    },
+    {
+      "col": 10,
+      "row": 8,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 11,
+      "row": 8,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 12,
+      "row": 8,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 13,
+      "row": 8,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 14,
+      "row": 8,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 15,
+      "row": 8,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 16,
+      "row": 8,
+      "terrain": "road",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": [],
+      "connections": [
+        "ne",
+        "sw"
+      ]
+    },
+    {
+      "col": 17,
+      "row": 8,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 18,
+      "row": 8,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 19,
+      "row": 8,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 20,
+      "row": 8,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 21,
+      "row": 8,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 22,
+      "row": 8,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 23,
+      "row": 8,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 0,
+      "row": 9,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 1,
+      "row": 9,
+      "terrain": "grove",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 2,
+      "row": 9,
+      "terrain": "grove",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 3,
+      "row": 9,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 4,
+      "row": 9,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 5,
+      "row": 9,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 6,
+      "row": 9,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 7,
+      "row": 9,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 8,
+      "row": 9,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 9,
+      "row": 9,
+      "terrain": "water",
+      "owner": null,
+      "floor": "dark-water",
+      "environmentEffects": []
+    },
+    {
+      "col": 10,
+      "row": 9,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 11,
+      "row": 9,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 12,
+      "row": 9,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 13,
+      "row": 9,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 14,
+      "row": 9,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 15,
+      "row": 9,
+      "terrain": "road",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": [],
+      "connections": [
+        "ne",
+        "sw"
+      ]
+    },
+    {
+      "col": 16,
+      "row": 9,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 17,
+      "row": 9,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 18,
+      "row": 9,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 19,
+      "row": 9,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 20,
+      "row": 9,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 21,
+      "row": 9,
+      "terrain": "village",
+      "owner": "enemy",
+      "floor": "green-plain",
+      "environmentEffects": [],
+      "connections": []
+    },
+    {
+      "col": 22,
+      "row": 9,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 23,
+      "row": 9,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 0,
+      "row": 10,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 1,
+      "row": 10,
+      "terrain": "grove",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 2,
+      "row": 10,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 3,
+      "row": 10,
+      "terrain": "road",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": [],
+      "connections": [
+        "e"
+      ]
+    },
+    {
+      "col": 4,
       "row": 10,
       "terrain": "road",
       "owner": null,
@@ -2180,7 +2027,7 @@
       ]
     },
     {
-      "col": 14,
+      "col": 5,
       "row": 10,
       "terrain": "road",
       "owner": null,
@@ -2188,13 +2035,11 @@
       "environmentEffects": [],
       "connections": [
         "e",
-        "w",
-        "ne",
-        "se"
+        "w"
       ]
     },
     {
-      "col": 15,
+      "col": 6,
       "row": 10,
       "terrain": "road",
       "owner": null,
@@ -2202,13 +2047,35 @@
       "environmentEffects": [],
       "connections": [
         "e",
-        "w",
-        "nw",
-        "sw"
+        "w"
       ]
     },
     {
-      "col": 16,
+      "col": 7,
+      "row": 10,
+      "terrain": "road",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": [],
+      "connections": [
+        "e",
+        "w"
+      ]
+    },
+    {
+      "col": 8,
+      "row": 10,
+      "terrain": "road",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": [],
+      "connections": [
+        "e",
+        "w"
+      ]
+    },
+    {
+      "col": 9,
       "row": 10,
       "terrain": "bridge",
       "owner": null,
@@ -2220,6 +2087,92 @@
       ]
     },
     {
+      "col": 10,
+      "row": 10,
+      "terrain": "road",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": [],
+      "connections": [
+        "e",
+        "w"
+      ]
+    },
+    {
+      "col": 11,
+      "row": 10,
+      "terrain": "road",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": [],
+      "connections": [
+        "e",
+        "w"
+      ]
+    },
+    {
+      "col": 12,
+      "row": 10,
+      "terrain": "road",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": [],
+      "connections": [
+        "e",
+        "w"
+      ]
+    },
+    {
+      "col": 13,
+      "row": 10,
+      "terrain": "road",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": [],
+      "connections": [
+        "e",
+        "w"
+      ]
+    },
+    {
+      "col": 14,
+      "row": 10,
+      "terrain": "road",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": [],
+      "connections": [
+        "e",
+        "w"
+      ]
+    },
+    {
+      "col": 15,
+      "row": 10,
+      "terrain": "road",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": [],
+      "connections": [
+        "e",
+        "ne",
+        "se",
+        "w"
+      ]
+    },
+    {
+      "col": 16,
+      "row": 10,
+      "terrain": "road",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": [],
+      "connections": [
+        "e",
+        "w"
+      ]
+    },
+    {
       "col": 17,
       "row": 10,
       "terrain": "road",
@@ -2240,9 +2193,7 @@
       "environmentEffects": [],
       "connections": [
         "e",
-        "w",
-        "ne",
-        "se"
+        "w"
       ]
     },
     {
@@ -2254,31 +2205,25 @@
       "environmentEffects": [],
       "connections": [
         "e",
-        "w",
-        "nw",
-        "sw"
+        "w"
       ]
     },
     {
       "col": 20,
       "row": 10,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "e",
-        "w"
-      ]
-    },
-    {
-      "col": 21,
-      "row": 10,
-      "terrain": "keep",
+      "terrain": "fort",
       "owner": "enemy",
       "floor": "green-plain",
       "environmentEffects": [],
-      "id": "dain-keep"
+      "id": "camp-center"
+    },
+    {
+      "col": 21,
+      "row": 10,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
     },
     {
       "col": 22,
@@ -2291,17 +2236,17 @@
     {
       "col": 23,
       "row": 10,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
       "col": 0,
       "row": 11,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
@@ -2323,17 +2268,17 @@
     {
       "col": 3,
       "row": 11,
-      "terrain": "grove",
+      "terrain": "plains",
       "owner": null,
-      "floor": "green-forest",
+      "floor": "green-plain",
       "environmentEffects": []
     },
     {
       "col": 4,
       "row": 11,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
@@ -2363,74 +2308,13 @@
     {
       "col": 8,
       "row": 11,
-      "terrain": "forest",
+      "terrain": "plains",
       "owner": null,
-      "floor": "green-forest",
+      "floor": "green-plain",
       "environmentEffects": []
     },
     {
       "col": 9,
-      "row": 11,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 10,
-      "row": 11,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 11,
-      "row": 11,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 12,
-      "row": 11,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 13,
-      "row": 11,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 14,
-      "row": 11,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "ne",
-        "nw",
-        "sw"
-      ]
-    },
-    {
-      "col": 15,
-      "row": 11,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 16,
       "row": 11,
       "terrain": "water",
       "owner": null,
@@ -2438,6 +2322,66 @@
       "environmentEffects": []
     },
     {
+      "col": 10,
+      "row": 11,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 11,
+      "row": 11,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 12,
+      "row": 11,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 13,
+      "row": 11,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 14,
+      "row": 11,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 15,
+      "row": 11,
+      "terrain": "road",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": [],
+      "connections": [
+        "nw",
+        "se"
+      ]
+    },
+    {
+      "col": 16,
+      "row": 11,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
       "col": 17,
       "row": 11,
       "terrain": "plains",
@@ -2448,15 +2392,10 @@
     {
       "col": 18,
       "row": 11,
-      "terrain": "road",
+      "terrain": "plains",
       "owner": null,
       "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "ne",
-        "nw",
-        "sw"
-      ]
+      "environmentEffects": []
     },
     {
       "col": 19,
@@ -2493,9 +2432,9 @@
     {
       "col": 23,
       "row": 11,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
@@ -2509,9 +2448,9 @@
     {
       "col": 1,
       "row": 12,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
@@ -2525,9 +2464,9 @@
     {
       "col": 3,
       "row": 12,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
@@ -2565,73 +2504,13 @@
     {
       "col": 8,
       "row": 12,
-      "terrain": "forest",
+      "terrain": "plains",
       "owner": null,
-      "floor": "green-forest",
+      "floor": "green-plain",
       "environmentEffects": []
     },
     {
       "col": 9,
-      "row": 12,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 10,
-      "row": 12,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 11,
-      "row": 12,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 12,
-      "row": 12,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 13,
-      "row": 12,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 14,
-      "row": 12,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "ne",
-        "se"
-      ]
-    },
-    {
-      "col": 15,
-      "row": 12,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 16,
       "row": 12,
       "terrain": "water",
       "owner": null,
@@ -2639,356 +2518,16 @@
       "environmentEffects": []
     },
     {
-      "col": 17,
-      "row": 12,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 18,
-      "row": 12,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "ne",
-        "se"
-      ]
-    },
-    {
-      "col": 19,
-      "row": 12,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 20,
-      "row": 12,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 21,
-      "row": 12,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 22,
-      "row": 12,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 23,
-      "row": 12,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 0,
-      "row": 13,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 1,
-      "row": 13,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 2,
-      "row": 13,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 3,
-      "row": 13,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 4,
-      "row": 13,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 5,
-      "row": 13,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 6,
-      "row": 13,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 7,
-      "row": 13,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 8,
-      "row": 13,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 9,
-      "row": 13,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
       "col": 10,
-      "row": 13,
-      "terrain": "forest",
+      "row": 12,
+      "terrain": "plains",
       "owner": null,
-      "floor": "green-forest",
+      "floor": "green-plain",
       "environmentEffects": []
     },
     {
       "col": 11,
-      "row": 13,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 12,
-      "row": 13,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 13,
-      "row": 13,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 14,
-      "row": 13,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "nw",
-        "sw"
-      ]
-    },
-    {
-      "col": 15,
-      "row": 13,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 16,
-      "row": 13,
-      "terrain": "shallow-water",
-      "owner": null,
-      "floor": "shallow-water",
-      "environmentEffects": []
-    },
-    {
-      "col": 17,
-      "row": 13,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 18,
-      "row": 13,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "nw",
-        "sw"
-      ]
-    },
-    {
-      "col": 19,
-      "row": 13,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 20,
-      "row": 13,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 21,
-      "row": 13,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 22,
-      "row": 13,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 23,
-      "row": 13,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 0,
-      "row": 14,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 1,
-      "row": 14,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 2,
-      "row": 14,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 3,
-      "row": 14,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 4,
-      "row": 14,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 5,
-      "row": 14,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 6,
-      "row": 14,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 7,
-      "row": 14,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 8,
-      "row": 14,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 9,
-      "row": 14,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 10,
-      "row": 14,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 11,
-      "row": 14,
+      "row": 12,
       "terrain": "plains",
       "owner": null,
       "floor": "green-plain",
@@ -2996,35 +2535,31 @@
     },
     {
       "col": 12,
-      "row": 14,
-      "terrain": "forest",
+      "row": 12,
+      "terrain": "plains",
       "owner": null,
-      "floor": "green-forest",
+      "floor": "green-plain",
       "environmentEffects": []
     },
     {
       "col": 13,
-      "row": 14,
-      "terrain": "forest",
+      "row": 12,
+      "terrain": "plains",
       "owner": null,
-      "floor": "green-forest",
+      "floor": "green-plain",
       "environmentEffects": []
     },
     {
       "col": 14,
-      "row": 14,
-      "terrain": "road",
+      "row": 12,
+      "terrain": "plains",
       "owner": null,
       "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "ne",
-        "se"
-      ]
+      "environmentEffects": []
     },
     {
       "col": 15,
-      "row": 14,
+      "row": 12,
       "terrain": "plains",
       "owner": null,
       "floor": "green-plain",
@@ -3032,51 +2567,51 @@
     },
     {
       "col": 16,
-      "row": 14,
-      "terrain": "shallow-water",
-      "owner": null,
-      "floor": "shallow-water",
-      "environmentEffects": []
-    },
-    {
-      "col": 17,
-      "row": 14,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 18,
-      "row": 14,
+      "row": 12,
       "terrain": "road",
       "owner": null,
       "floor": "green-plain",
       "environmentEffects": [],
       "connections": [
-        "ne",
-        "sw"
+        "nw",
+        "se"
       ]
     },
     {
-      "col": 19,
-      "row": 14,
-      "terrain": "plains",
+      "col": 17,
+      "row": 12,
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 18,
+      "row": 12,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 19,
+      "row": 12,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
       "col": 20,
-      "row": 14,
-      "terrain": "plains",
+      "row": 12,
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
       "col": 21,
-      "row": 14,
+      "row": 12,
       "terrain": "plains",
       "owner": null,
       "floor": "green-plain",
@@ -3084,39 +2619,39 @@
     },
     {
       "col": 22,
-      "row": 14,
-      "terrain": "plains",
+      "row": 12,
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
       "col": 23,
-      "row": 14,
-      "terrain": "plains",
+      "row": 12,
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
       "col": 0,
-      "row": 15,
-      "terrain": "plains",
+      "row": 13,
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
       "col": 1,
-      "row": 15,
-      "terrain": "plains",
+      "row": 13,
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
       "col": 2,
-      "row": 15,
+      "row": 13,
       "terrain": "forest",
       "owner": null,
       "floor": "green-forest",
@@ -3124,7 +2659,7 @@
     },
     {
       "col": 3,
-      "row": 15,
+      "row": 13,
       "terrain": "forest",
       "owner": null,
       "floor": "green-forest",
@@ -3132,7 +2667,7 @@
     },
     {
       "col": 4,
-      "row": 15,
+      "row": 13,
       "terrain": "village",
       "owner": "player",
       "floor": "green-plain",
@@ -3141,6 +2676,398 @@
     },
     {
       "col": 5,
+      "row": 13,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 6,
+      "row": 13,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 7,
+      "row": 13,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 8,
+      "row": 13,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 9,
+      "row": 13,
+      "terrain": "water",
+      "owner": null,
+      "floor": "dark-water",
+      "environmentEffects": []
+    },
+    {
+      "col": 10,
+      "row": 13,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 11,
+      "row": 13,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 12,
+      "row": 13,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 13,
+      "row": 13,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 14,
+      "row": 13,
+      "terrain": "hill",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 15,
+      "row": 13,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 16,
+      "row": 13,
+      "terrain": "road",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": [],
+      "connections": [
+        "nw",
+        "se"
+      ]
+    },
+    {
+      "col": 17,
+      "row": 13,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 18,
+      "row": 13,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 19,
+      "row": 13,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 20,
+      "row": 13,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 21,
+      "row": 13,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 22,
+      "row": 13,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 23,
+      "row": 13,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 0,
+      "row": 14,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 1,
+      "row": 14,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 2,
+      "row": 14,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 3,
+      "row": 14,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 4,
+      "row": 14,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 5,
+      "row": 14,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 6,
+      "row": 14,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 7,
+      "row": 14,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 8,
+      "row": 14,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 9,
+      "row": 14,
+      "terrain": "water",
+      "owner": null,
+      "floor": "dark-water",
+      "environmentEffects": []
+    },
+    {
+      "col": 10,
+      "row": 14,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 11,
+      "row": 14,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 12,
+      "row": 14,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 13,
+      "row": 14,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 14,
+      "row": 14,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 15,
+      "row": 14,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 16,
+      "row": 14,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 17,
+      "row": 14,
+      "terrain": "road",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": [],
+      "connections": [
+        "nw",
+        "se"
+      ]
+    },
+    {
+      "col": 18,
+      "row": 14,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 19,
+      "row": 14,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 20,
+      "row": 14,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 21,
+      "row": 14,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 22,
+      "row": 14,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 23,
+      "row": 14,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 0,
+      "row": 15,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 1,
+      "row": 15,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 2,
+      "row": 15,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 3,
+      "row": 15,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 4,
+      "row": 15,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 5,
       "row": 15,
       "terrain": "forest",
       "owner": null,
@@ -3174,9 +3101,9 @@
     {
       "col": 9,
       "row": 15,
-      "terrain": "forest",
+      "terrain": "water",
       "owner": null,
-      "floor": "green-forest",
+      "floor": "dark-water",
       "environmentEffects": []
     },
     {
@@ -3214,31 +3141,162 @@
     {
       "col": 14,
       "row": 15,
-      "terrain": "road",
+      "terrain": "plains",
       "owner": null,
       "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "e",
-        "nw",
-        "sw"
-      ]
+      "environmentEffects": []
     },
     {
       "col": 15,
       "row": 15,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 16,
+      "row": 15,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 17,
+      "row": 15,
       "terrain": "road",
       "owner": null,
       "floor": "green-plain",
       "environmentEffects": [],
       "connections": [
-        "e",
-        "w"
+        "nw",
+        "se"
       ]
     },
     {
-      "col": 16,
+      "col": 18,
       "row": 15,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 19,
+      "row": 15,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 20,
+      "row": 15,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 21,
+      "row": 15,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 22,
+      "row": 15,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 23,
+      "row": 15,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 0,
+      "row": 16,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 1,
+      "row": 16,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 2,
+      "row": 16,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 3,
+      "row": 16,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 4,
+      "row": 16,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 5,
+      "row": 16,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 6,
+      "row": 16,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 7,
+      "row": 16,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 8,
+      "row": 16,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 9,
+      "row": 16,
       "terrain": "ford",
       "owner": null,
       "floor": "shallow-water",
@@ -3249,164 +3307,71 @@
       ]
     },
     {
-      "col": 17,
-      "row": 15,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "w",
-        "ne"
-      ]
-    },
-    {
-      "col": 18,
-      "row": 15,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 19,
-      "row": 15,
-      "terrain": "village",
-      "owner": "enemy",
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": []
-    },
-    {
-      "col": 20,
-      "row": 15,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 21,
-      "row": 15,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 22,
-      "row": 15,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 23,
-      "row": 15,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 0,
-      "row": 16,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 1,
-      "row": 16,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 2,
-      "row": 16,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 3,
-      "row": 16,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 4,
-      "row": 16,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 5,
-      "row": 16,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 6,
-      "row": 16,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 7,
-      "row": 16,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 8,
-      "row": 16,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 9,
-      "row": 16,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
       "col": 10,
       "row": 16,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
       "col": 11,
       "row": 16,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 12,
+      "row": 16,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 13,
+      "row": 16,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 14,
+      "row": 16,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 15,
+      "row": 16,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 16,
+      "row": 16,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 17,
+      "row": 16,
       "terrain": "plains",
       "owner": null,
       "floor": "green-plain",
       "environmentEffects": []
     },
     {
-      "col": 12,
+      "col": 18,
       "row": 16,
       "terrain": "fort",
       "owner": "enemy",
@@ -3415,62 +3380,6 @@
       "id": "camp-south"
     },
     {
-      "col": 13,
-      "row": 16,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "e",
-        "w"
-      ]
-    },
-    {
-      "col": 14,
-      "row": 16,
-      "terrain": "road",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": [],
-      "connections": [
-        "w",
-        "ne"
-      ]
-    },
-    {
-      "col": 15,
-      "row": 16,
-      "terrain": "shallow-water",
-      "owner": null,
-      "floor": "shallow-water",
-      "environmentEffects": []
-    },
-    {
-      "col": 16,
-      "row": 16,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 17,
-      "row": 16,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 18,
-      "row": 16,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
       "col": 19,
       "row": 16,
       "terrain": "plains",
@@ -3505,7 +3414,7 @@
     {
       "col": 23,
       "row": 16,
-      "terrain": "hill",
+      "terrain": "plains",
       "owner": null,
       "floor": "green-plain",
       "environmentEffects": []
@@ -3513,17 +3422,17 @@
     {
       "col": 0,
       "row": 17,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
       "col": 1,
       "row": 17,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
@@ -3585,13 +3494,69 @@
     {
       "col": 9,
       "row": 17,
-      "terrain": "plains",
+      "terrain": "water",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "dark-water",
       "environmentEffects": []
     },
     {
       "col": 10,
+      "row": 17,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 11,
+      "row": 17,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 12,
+      "row": 17,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 13,
+      "row": 17,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 14,
+      "row": 17,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 15,
+      "row": 17,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 16,
+      "row": 17,
+      "terrain": "forest",
+      "owner": null,
+      "floor": "green-forest",
+      "environmentEffects": []
+    },
+    {
+      "col": 17,
       "row": 17,
       "terrain": "plains",
       "owner": null,
@@ -3599,7 +3564,15 @@
       "environmentEffects": []
     },
     {
-      "col": 11,
+      "col": 18,
+      "row": 17,
+      "terrain": "plains",
+      "owner": null,
+      "floor": "green-plain",
+      "environmentEffects": []
+    },
+    {
+      "col": 19,
       "row": 17,
       "terrain": "village",
       "owner": "enemy",
@@ -3608,73 +3581,9 @@
       "connections": []
     },
     {
-      "col": 12,
-      "row": 17,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 13,
-      "row": 17,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 14,
-      "row": 17,
-      "terrain": "plains",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
-      "col": 15,
-      "row": 17,
-      "terrain": "shallow-water",
-      "owner": null,
-      "floor": "shallow-water",
-      "environmentEffects": []
-    },
-    {
-      "col": 16,
-      "row": 17,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 17,
-      "row": 17,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 18,
-      "row": 17,
-      "terrain": "forest",
-      "owner": null,
-      "floor": "green-forest",
-      "environmentEffects": []
-    },
-    {
-      "col": 19,
-      "row": 17,
-      "terrain": "hill",
-      "owner": null,
-      "floor": "green-plain",
-      "environmentEffects": []
-    },
-    {
       "col": 20,
       "row": 17,
-      "terrain": "hill",
+      "terrain": "plains",
       "owner": null,
       "floor": "green-plain",
       "environmentEffects": []
@@ -3706,9 +3615,9 @@
     {
       "col": 0,
       "row": 18,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
@@ -3762,57 +3671,57 @@
     {
       "col": 7,
       "row": 18,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
       "col": 8,
       "row": 18,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
       "col": 9,
       "row": 18,
-      "terrain": "plains",
+      "terrain": "water",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "dark-water",
       "environmentEffects": []
     },
     {
       "col": 10,
       "row": 18,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
       "col": 11,
       "row": 18,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
       "col": 12,
       "row": 18,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
       "col": 13,
       "row": 18,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
@@ -3826,9 +3735,9 @@
     {
       "col": 15,
       "row": 18,
-      "terrain": "shallow-water",
+      "terrain": "forest",
       "owner": null,
-      "floor": "shallow-water",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
@@ -3842,25 +3751,25 @@
     {
       "col": 17,
       "row": 18,
-      "terrain": "forest",
+      "terrain": "plains",
       "owner": null,
-      "floor": "green-forest",
+      "floor": "green-plain",
       "environmentEffects": []
     },
     {
       "col": 18,
       "row": 18,
-      "terrain": "forest",
+      "terrain": "plains",
       "owner": null,
-      "floor": "green-forest",
+      "floor": "green-plain",
       "environmentEffects": []
     },
     {
       "col": 19,
       "row": 18,
-      "terrain": "forest",
+      "terrain": "plains",
       "owner": null,
-      "floor": "green-forest",
+      "floor": "green-plain",
       "environmentEffects": []
     },
     {
@@ -3970,9 +3879,9 @@
     {
       "col": 9,
       "row": 19,
-      "terrain": "plains",
+      "terrain": "water",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "dark-water",
       "environmentEffects": []
     },
     {
@@ -3986,17 +3895,17 @@
     {
       "col": 11,
       "row": 19,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
       "col": 12,
       "row": 19,
-      "terrain": "plains",
+      "terrain": "forest",
       "owner": null,
-      "floor": "green-plain",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {
@@ -4018,9 +3927,9 @@
     {
       "col": 15,
       "row": 19,
-      "terrain": "shallow-water",
+      "terrain": "forest",
       "owner": null,
-      "floor": "shallow-water",
+      "floor": "green-forest",
       "environmentEffects": []
     },
     {

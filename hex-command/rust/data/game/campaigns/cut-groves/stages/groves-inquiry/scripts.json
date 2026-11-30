@@ -31,9 +31,7 @@
       "remembers": true,
       "when": {
         "own": {
-          "tile": {
-            "location": "camp-north"
-          },
+          "tile": { "location": "camp-north" },
           "faction": "player",
           "turns": null,
           "when": null
@@ -42,35 +40,29 @@
       "objective": {
         "faction": "player",
         "id": "camp-north",
-        "label": "Inspect the northern timber camp",
+        "label": "Inspect the northern timber fort",
         "intent": {
           "own": {
-            "tile": {
-              "location": "camp-north"
-            },
+            "tile": { "location": "camp-north" },
             "faction": "player",
             "turns": null,
             "when": null
           }
         },
         "optional": false,
-        "visibleWhen": {
-          "always": true
-        },
+        "visibleWhen": { "always": true },
         "availableWhen": null,
         "satisfiedWhen": null,
         "preserveLives": null,
         "playerMarker": null
       },
       "actions": [
-        {
-          "setFlag": "clue-north"
-        },
+        { "setFlag": "clue-north" },
         {
           "say": [
             {
               "portrait": "thorncaller",
-              "text": "Half-spoiled meal sacks and clipped copper in the pay-box. The foreman was starving his own crews and pocketing the coin.",
+              "text": "Half-spoiled meal sacks and clipped copper in the pay-box. Whoever runs these camps was starving his own crews and pocketing the coin.",
               "character": "tala",
               "speaker": null,
               "sound": null
@@ -86,9 +78,7 @@
       "remembers": true,
       "when": {
         "own": {
-          "tile": {
-            "location": "camp-center"
-          },
+          "tile": { "location": "camp-center" },
           "faction": "player",
           "turns": null,
           "when": null
@@ -97,35 +87,29 @@
       "objective": {
         "faction": "player",
         "id": "camp-center",
-        "label": "Inspect the central timber camp",
+        "label": "Inspect the central timber fort",
         "intent": {
           "own": {
-            "tile": {
-              "location": "camp-center"
-            },
+            "tile": { "location": "camp-center" },
             "faction": "player",
             "turns": null,
             "when": null
           }
         },
         "optional": false,
-        "visibleWhen": {
-          "always": true
-        },
+        "visibleWhen": { "always": true },
         "availableWhen": null,
         "satisfiedWhen": null,
         "preserveLives": null,
         "playerMarker": null
       },
       "actions": [
-        {
-          "setFlag": "clue-center"
-        },
+        { "setFlag": "clue-center" },
         {
           "say": [
             {
               "portrait": "worker",
-              "text": "Don\u2019t shoot! Half the crew threw down their axes three days back and demanded full pay. The foreman barred the gates and sent for hired knives.",
+              "text": "Don’t shoot! Half the crew threw down their axes three days back and demanded full pay. The foreman barred the gates and sent for hired knives.",
               "character": null,
               "speaker": "Timber Worker",
               "sound": null
@@ -141,9 +125,7 @@
       "remembers": true,
       "when": {
         "own": {
-          "tile": {
-            "location": "camp-south"
-          },
+          "tile": { "location": "camp-south" },
           "faction": "player",
           "turns": null,
           "when": null
@@ -152,35 +134,29 @@
       "objective": {
         "faction": "player",
         "id": "camp-south",
-        "label": "Inspect the southern timber camp",
+        "label": "Inspect the southern timber fort",
         "intent": {
           "own": {
-            "tile": {
-              "location": "camp-south"
-            },
+            "tile": { "location": "camp-south" },
             "faction": "player",
             "turns": null,
             "when": null
           }
         },
         "optional": false,
-        "visibleWhen": {
-          "always": true
-        },
+        "visibleWhen": { "always": true },
         "availableWhen": null,
         "satisfiedWhen": null,
         "preserveLives": null,
         "playerMarker": null
       },
       "actions": [
-        {
-          "setFlag": "clue-south"
-        },
+        { "setFlag": "clue-south" },
         {
           "say": [
             {
               "portrait": "worker",
-              "text": "I heard the foreman\u2019s men by the lime-pit\u2014cheaper to bury the loud ones in the groves and blame the beasts than pay a season\u2019s wages.",
+              "text": "I heard the foreman’s men by the lime-pit—cheaper to bury the loud ones in the groves and blame the beasts than pay a season’s wages.",
               "character": null,
               "speaker": "Hiding Hauler",
               "sound": null
@@ -208,23 +184,17 @@
               }
             }
           },
-          {
-            "not": {
-              "flag": "dain-spared"
-            }
-          }
+          { "not": { "flag": "dain-spared" } }
         ]
       },
       "actions": [
-        {
-          "setFlag": "dain-killed"
-        },
+        { "setFlag": "dain-killed" },
         {
           "say": [
             {
-              "portrait": "fox-spearguard-l2",
-              "text": "Dain is down. Now tear open all three camps and see what they were really cutting here.",
-              "character": "renn",
+              "portrait": "fox-spearguard",
+              "text": "Dain is down! Now push through and crack open all three forts behind him.",
+              "character": "bram",
               "speaker": null,
               "sound": null
             }
@@ -240,15 +210,9 @@
       "objective": null,
       "when": {
         "all": [
-          {
-            "flag": "clue-north"
-          },
-          {
-            "flag": "clue-center"
-          },
-          {
-            "flag": "clue-south"
-          },
+          { "flag": "clue-north" },
+          { "flag": "clue-center" },
+          { "flag": "clue-south" },
           {
             "survives": {
               "company": "enemy",
@@ -261,21 +225,19 @@
         ]
       },
       "actions": [
-        {
-          "setFlag": "dain-spared"
-        },
+        { "setFlag": "dain-spared" },
         {
           "say": [
             {
-              "portrait": "fox-spearguard-l2",
-              "text": "Three camps, Captain. Starved crews, smashed axes, and a fresh lime-pit\u2014all behind your own palisades. Your foreman killed them.",
+              "portrait": "wildkeeper",
+              "text": "You’re searching under the wrong trees, Captain. Starved crews, smashed axes, and a fresh lime-pit—all behind your own line. Your foreman killed them.",
               "character": "renn",
               "speaker": null,
               "sound": null
             },
             {
               "portrait": "commander",
-              "text": "...fuck. Lower the spears. If my employers sent me to cover their own butcher\u2019s bill, we\u2019re not finished with them.",
+              "text": "...fuck. Lower the spears. If they sent me out here to cover their own butcher’s bill, the village council needs to hear this from both of us. Come with me.",
               "character": "dain",
               "speaker": null,
               "sound": null
@@ -283,7 +245,7 @@
           ]
         },
         {
-          "victory": "All three camps exposed the foreman\u2019s slaughter; Captain Dain stood down."
+          "victory": "All three forts exposed the foreman’s slaughter; Captain Dain stood down to face the village council."
         }
       ]
     },
@@ -295,23 +257,26 @@
       "objective": null,
       "when": {
         "all": [
-          {
-            "flag": "clue-north"
-          },
-          {
-            "flag": "clue-center"
-          },
-          {
-            "flag": "clue-south"
-          },
-          {
-            "flag": "dain-killed"
-          }
+          { "flag": "clue-north" },
+          { "flag": "clue-center" },
+          { "flag": "clue-south" },
+          { "flag": "dain-killed" }
         ]
       },
       "actions": [
         {
-          "victory": "Dain fell in the groves, and all three camps exposed the foreman\u2019s slaughter."
+          "say": [
+            {
+              "portrait": "wildkeeper",
+              "text": "Starved crews, smashed axes, and a lime-pit—all behind their own palisades. If we leave a dead Captain here, the village council will just send another. We march to the council ourselves with the proof.",
+              "character": "renn",
+              "speaker": null,
+              "sound": null
+            }
+          ]
+        },
+        {
+          "victory": "Dain fell at the crossing, and all three forts exposed the foreman’s slaughter."
         }
       ]
     }

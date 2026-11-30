@@ -1,23 +1,12 @@
 # Cut Groves
 
-Woodland beastfolk discover fresh axe-blazes cut deep into their sacred groves.
-Human Captain Dain marches in with spearmen under an official inquiry into
-slain timber workers. Both sides accuse the other of breaking the old road
-charter, and fighting erupts across the daytime forest.
+## Premise & Arc
+Wildkeeper Renn’s woodland warband finds fresh axe-blazes on their sacred groves just as human Captain Dain blocks the river crossing on an official inquiry into slain timber workers. Hot-headed fox spearguard Bram sparks the clash; Renn realizes the real culprits are inside the three timber forts behind Dain’s line.
 
-## Stage 1 — Axe Marks in the Grove
-
-Three fortified timber camps sit behind Dain's line, each ringed by dense
-woodland. Thorncallers carrying Forestcloak can slip through the trees unseen
-unless an enemy steps adjacent, rewarding ambush and stealth while still
-allowing a direct push. Reaching all three camps uncovers physical proof of
-what happened to the crews: shorted rations and clipped coin, a workers'
-strike met with barred gates, and a fresh lime-pit where the foreman's hired
-knives planned to bury anyone demanding pay and blame the beasts.
-
-## Branching Consequence
-
-All three camps must be inspected to finish Stage 1. If Dain is still alive
-when the truth comes out, he stands down (`dain-spared`) and joins the company
-in Stage 2. If Dain falls first (`dain-killed`), the woodland forces still
-uncover the plot alone and proceed into Stage 2 without him.
+## Stage 1 — Axe Marks in the Grove (`groves-inquiry`)
+- **Lighting / Visibility:** Daylight, no fog. Thorncallers (`forestcloak`) can slip around Dain’s central river cordon via wooded north and south fords; human scouts have extended sight without forest penetration.
+- **Economy:** No keeps on either side — fixed all-L1 warband (7 beastfolk) vs Dain’s central cordon + 3 fort pickets (9 humans).
+- **Objectives:** Inspect all 3 fortified timber camps behind Dain (`camp-north`, `camp-center`, `camp-south`) to uncover physical evidence of unpaid crews, a wage strike, and the foreman’s lime-pit executions.
+- **Branching & Stage 2 Hook:**
+  - `dain-spared`: Inspect all 3 forts while Dain lives → Dain stands down and brings Renn to the village council.
+  - `dain-killed`: Kill Dain first, then inspect all 3 forts → Renn marches to the village council alone so they don’t just send another captain.

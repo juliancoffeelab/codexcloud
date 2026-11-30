@@ -1,15 +1,15 @@
 {
   "id": "cut-groves",
   "name": "Cut Groves",
-  "tagline": "Axe marks on sacred bark. Three forts hiding a butcher's bill.",
-  "description": "Lead Renn’s woodland warriors when Captain Dain’s spearmen push into the sacred groves investigating slain timber crews. Slip through the trees or break his line to inspect the three fortified logging camps and uncover who really killed the workers.",
-  "shortDescription": "Inspect three fortified timber camps in the groves and expose who killed the workers.",
+  "tagline": "Axe marks on sacred bark. Three forts behind the Captain's line.",
+  "description": "Lead Wildkeeper Renn’s woodland warband when Captain Dain’s spearmen block the river crossing investigating slain timber crews. Slip past his cordon through the trees or break his line to inspect the three timber forts behind him and uncover who really killed the workers.",
+  "shortDescription": "Get past Captain Dain’s cordon to inspect three timber forts behind his line.",
   "race": "beast",
-  "leader": "fox-spearguard-l2",
+  "leader": "wildkeeper",
   "ending": [
     {
-      "portrait": "fox-spearguard-l2",
-      "text": "The groves keep their own count. Now we know who sent the axes—and who paid for the graves.",
+      "portrait": "wildkeeper",
+      "text": "The groves keep their own count. Now the village council will hear who really swung the axes—and who paid for the graves.",
       "character": "renn",
       "speaker": null,
       "sound": null
@@ -19,18 +19,10 @@
     "stages/groves-inquiry/stage.json"
   ],
   "characters": [
-    {
-      "id": "renn",
-      "name": "Renn"
-    },
-    {
-      "id": "tala",
-      "name": "Tala"
-    },
-    {
-      "id": "dain",
-      "name": "Captain Dain"
-    }
+    { "id": "renn", "name": "Renn" },
+    { "id": "bram", "name": "Bram" },
+    { "id": "tala", "name": "Tala" },
+    { "id": "dain", "name": "Captain Dain" }
   ],
   "carryover": {
     "goldLimit": 10,
